@@ -1,0 +1,5714 @@
+{
+ "projects": [
+  {
+   "repo": "mo7ammednabil/SAKANAK",
+   "url": "https://github.com/mo7ammednabil/SAKANAK",
+   "name": "Sakanak",
+   "description": "",
+   "own": true,
+   "android": true,
+   "tech": [
+    "Jetpack Compose",
+    "MVVM",
+    "Navigation",
+    "Retrofit",
+    "OkHttp",
+    "DataStore",
+    "Coil",
+    "Coroutines",
+    "React",
+    "Vite",
+    "Tailwind CSS",
+    "Express"
+   ],
+   "languages": {
+    "Kotlin": 1036718,
+    "TypeScript": 445817,
+    "Jupyter Notebook": 220122,
+    "Python": 12363,
+    "CSS": 811,
+    "JavaScript": 777,
+    "HTML": 478,
+    "Procfile": 55
+   },
+   "files": [
+    [
+     "000eb0f3d0",
+     "Kotlin",
+     2269
+    ],
+    [
+     "00a869fed5",
+     "TypeScript",
+     371
+    ],
+    [
+     "019db6633c",
+     "Kotlin",
+     775
+    ],
+    [
+     "029f38a0b2",
+     "TypeScript",
+     1808
+    ],
+    [
+     "02a63d39ec",
+     "TypeScript",
+     273
+    ],
+    [
+     "0326a21c13",
+     "Kotlin",
+     8638
+    ],
+    [
+     "037696520e",
+     "Kotlin",
+     7629
+    ],
+    [
+     "0406f97221",
+     "Python",
+     6142
+    ],
+    [
+     "04176d5e07",
+     "TypeScript",
+     241
+    ],
+    [
+     "04347bcc8e",
+     "TypeScript",
+     2683
+    ],
+    [
+     "04afb71b0c",
+     "TypeScript",
+     395
+    ],
+    [
+     "04f0c2dcb6",
+     "TypeScript",
+     7004
+    ],
+    [
+     "052b7abbd5",
+     "TypeScript",
+     66
+    ],
+    [
+     "066ed03f55",
+     "TypeScript",
+     1459
+    ],
+    [
+     "06f92aa8a5",
+     "TypeScript",
+     2488
+    ],
+    [
+     "083c5fd3e4",
+     "TypeScript",
+     385
+    ],
+    [
+     "086d041c78",
+     "Kotlin",
+     6025
+    ],
+    [
+     "08f6808600",
+     "Kotlin",
+     2047
+    ],
+    [
+     "09204c1250",
+     "TypeScript",
+     155
+    ],
+    [
+     "09cfbe3ae5",
+     "TypeScript",
+     393
+    ],
+    [
+     "0a34d84ad5",
+     "TypeScript",
+     155
+    ],
+    [
+     "0a57e3a49a",
+     "Kotlin",
+     1999
+    ],
+    [
+     "0a7c277a46",
+     "Kotlin",
+     4405
+    ],
+    [
+     "0ac1d942a5",
+     "Kotlin",
+     893
+    ],
+    [
+     "0b5bee6d56",
+     "Kotlin",
+     647
+    ],
+    [
+     "0bceedb691",
+     "Kotlin",
+     2838
+    ],
+    [
+     "0ca2c84236",
+     "Kotlin",
+     230
+    ],
+    [
+     "0fd4923344",
+     "Kotlin",
+     24748
+    ],
+    [
+     "104f3270bd",
+     "TypeScript",
+     945
+    ],
+    [
+     "116f76136b",
+     "TypeScript",
+     273
+    ],
+    [
+     "117df90853",
+     "Kotlin",
+     21602
+    ],
+    [
+     "1257273e69",
+     "TypeScript",
+     9725
+    ],
+    [
+     "126f555218",
+     "TypeScript",
+     56
+    ],
+    [
+     "1365ea5108",
+     "TypeScript",
+     156
+    ],
+    [
+     "139e641a29",
+     "TypeScript",
+     1289
+    ],
+    [
+     "13ff1f385d",
+     "Kotlin",
+     1171
+    ],
+    [
+     "15011393f2",
+     "TypeScript",
+     683
+    ],
+    [
+     "15093cb358",
+     "Kotlin",
+     8918
+    ],
+    [
+     "162e0ea5ca",
+     "TypeScript",
+     682
+    ],
+    [
+     "17276a9ea0",
+     "Kotlin",
+     10088
+    ],
+    [
+     "1742c6bbbc",
+     "TypeScript",
+     714
+    ],
+    [
+     "1755ac1b16",
+     "TypeScript",
+     1691
+    ],
+    [
+     "1885baf3fa",
+     "Kotlin",
+     6524
+    ],
+    [
+     "18d095ccd4",
+     "Kotlin",
+     989
+    ],
+    [
+     "18f9238d89",
+     "TypeScript",
+     842
+    ],
+    [
+     "1916c504df",
+     "TypeScript",
+     877
+    ],
+    [
+     "19cf281c1b",
+     "TypeScript",
+     808
+    ],
+    [
+     "1a8136fad5",
+     "Kotlin",
+     1260
+    ],
+    [
+     "1aeb5e8cb0",
+     "TypeScript",
+     602
+    ],
+    [
+     "1b0c2e5520",
+     "TypeScript",
+     307
+    ],
+    [
+     "1bd31656e6",
+     "TypeScript",
+     1623
+    ],
+    [
+     "1c08ea8c2a",
+     "Kotlin",
+     3868
+    ],
+    [
+     "1c836ebedc",
+     "TypeScript",
+     322
+    ],
+    [
+     "1ca17a594c",
+     "TypeScript",
+     171
+    ],
+    [
+     "1d520e3f41",
+     "Kotlin",
+     4955
+    ],
+    [
+     "1e44561d7b",
+     "Kotlin",
+     7244
+    ],
+    [
+     "1edc1d2764",
+     "Kotlin",
+     371
+    ],
+    [
+     "1eff7dcf83",
+     "Kotlin",
+     3278
+    ],
+    [
+     "1fa279ead0",
+     "TypeScript",
+     821
+    ],
+    [
+     "20604522aa",
+     "TypeScript",
+     745
+    ],
+    [
+     "2080c6c8a7",
+     "TypeScript",
+     329
+    ],
+    [
+     "21d71efa92",
+     "TypeScript",
+     3609
+    ],
+    [
+     "21e6c028af",
+     "TypeScript",
+     82
+    ],
+    [
+     "2209b2ea8a",
+     "TypeScript",
+     3639
+    ],
+    [
+     "221defe3ba",
+     "TypeScript",
+     312
+    ],
+    [
+     "2334d00a91",
+     "TypeScript",
+     130
+    ],
+    [
+     "235cbbc633",
+     "TypeScript",
+     466
+    ],
+    [
+     "23d836181c",
+     "Kotlin",
+     23206
+    ],
+    [
+     "243a5df337",
+     "Kotlin",
+     2306
+    ],
+    [
+     "2505b47718",
+     "TypeScript",
+     157
+    ],
+    [
+     "25328cf08e",
+     "Kotlin",
+     23578
+    ],
+    [
+     "256718dc5f",
+     "TypeScript",
+     4206
+    ],
+    [
+     "25d261b56f",
+     "TypeScript",
+     9422
+    ],
+    [
+     "25fde8369e",
+     "Kotlin",
+     6145
+    ],
+    [
+     "2615844c7a",
+     "Kotlin",
+     558
+    ],
+    [
+     "27dc8c14cd",
+     "Kotlin",
+     729
+    ],
+    [
+     "287b6770b1",
+     "TypeScript",
+     1893
+    ],
+    [
+     "28a3325a0b",
+     "TypeScript",
+     1730
+    ],
+    [
+     "2a116607d5",
+     "TypeScript",
+     661
+    ],
+    [
+     "2ab32ca30f",
+     "TypeScript",
+     855
+    ],
+    [
+     "2acd7adc79",
+     "Kotlin",
+     645
+    ],
+    [
+     "2b6b07f21f",
+     "JavaScript",
+     58
+    ],
+    [
+     "2d9bc89acf",
+     "Kotlin",
+     1986
+    ],
+    [
+     "2e2f6fd66f",
+     "TypeScript",
+     334
+    ],
+    [
+     "2e414f3447",
+     "Kotlin",
+     343
+    ],
+    [
+     "2e5084f9f5",
+     "Kotlin",
+     645
+    ],
+    [
+     "2fd084420b",
+     "Kotlin",
+     12935
+    ],
+    [
+     "308d8271c7",
+     "TypeScript",
+     4575
+    ],
+    [
+     "31ac87427e",
+     "Kotlin",
+     2711
+    ],
+    [
+     "32ad93eb35",
+     "Kotlin",
+     696
+    ],
+    [
+     "3374b752eb",
+     "TypeScript",
+     2308
+    ],
+    [
+     "33f0c7b938",
+     "Kotlin",
+     6306
+    ],
+    [
+     "33f728f868",
+     "TypeScript",
+     5102
+    ],
+    [
+     "3419ce0a5e",
+     "Kotlin",
+     1807
+    ],
+    [
+     "34609968e7",
+     "Kotlin",
+     6321
+    ],
+    [
+     "3617dae6d2",
+     "Kotlin",
+     2871
+    ],
+    [
+     "3739bcc105",
+     "Kotlin",
+     10533
+    ],
+    [
+     "375f6d00d2",
+     "Kotlin",
+     7614
+    ],
+    [
+     "393f4cc553",
+     "TypeScript",
+     303
+    ],
+    [
+     "39d8d64767",
+     "Kotlin",
+     6647
+    ],
+    [
+     "3a23d483d6",
+     "TypeScript",
+     5776
+    ],
+    [
+     "3a8b797fad",
+     "TypeScript",
+     3081
+    ],
+    [
+     "3d14cb5c95",
+     "TypeScript",
+     412
+    ],
+    [
+     "3e2753aaae",
+     "TypeScript",
+     2582
+    ],
+    [
+     "3f4812911b",
+     "Kotlin",
+     6573
+    ],
+    [
+     "3f875b9427",
+     "TypeScript",
+     801
+    ],
+    [
+     "4063073110",
+     "TypeScript",
+     1263
+    ],
+    [
+     "415a20525a",
+     "TypeScript",
+     686
+    ],
+    [
+     "424ba5c6e7",
+     "TypeScript",
+     66
+    ],
+    [
+     "427d932c21",
+     "Kotlin",
+     2683
+    ],
+    [
+     "430938cc45",
+     "TypeScript",
+     659
+    ],
+    [
+     "44ae04a150",
+     "Kotlin",
+     5258
+    ],
+    [
+     "44d03cd84e",
+     "TypeScript",
+     2431
+    ],
+    [
+     "45f6cd8da8",
+     "TypeScript",
+     1011
+    ],
+    [
+     "4689814dff",
+     "TypeScript",
+     335
+    ],
+    [
+     "476c943a72",
+     "Kotlin",
+     1739
+    ],
+    [
+     "47df8dc1be",
+     "TypeScript",
+     315
+    ],
+    [
+     "47f6b03f36",
+     "TypeScript",
+     2994
+    ],
+    [
+     "49511a587b",
+     "Kotlin",
+     928
+    ],
+    [
+     "4952a159e1",
+     "Kotlin",
+     21691
+    ],
+    [
+     "49833c0238",
+     "TypeScript",
+     865
+    ],
+    [
+     "49c0aba554",
+     "Kotlin",
+     3911
+    ],
+    [
+     "49d7cd31fe",
+     "Kotlin",
+     2278
+    ],
+    [
+     "4b286e340a",
+     "Kotlin",
+     2942
+    ],
+    [
+     "4c162a4d95",
+     "Kotlin",
+     336
+    ],
+    [
+     "4cdbaa3592",
+     "TypeScript",
+     1203
+    ],
+    [
+     "4d5af6f118",
+     "TypeScript",
+     654
+    ],
+    [
+     "4dd32a2e4d",
+     "Kotlin",
+     258
+    ],
+    [
+     "4de06bbfe2",
+     "Python",
+     1187
+    ],
+    [
+     "4e3e830b55",
+     "TypeScript",
+     1447
+    ],
+    [
+     "4e529f9a7b",
+     "TypeScript",
+     329
+    ],
+    [
+     "4ea2f287a9",
+     "Kotlin",
+     3291
+    ],
+    [
+     "4efeff2564",
+     "TypeScript",
+     1388
+    ],
+    [
+     "4f3289abe0",
+     "TypeScript",
+     1352
+    ],
+    [
+     "4fdeb22a5f",
+     "TypeScript",
+     677
+    ],
+    [
+     "5053576d4b",
+     "Kotlin",
+     69550
+    ],
+    [
+     "51c6840ab1",
+     "Kotlin",
+     17068
+    ],
+    [
+     "5218d9ccc3",
+     "Kotlin",
+     356
+    ],
+    [
+     "52b2538f66",
+     "Kotlin",
+     309
+    ],
+    [
+     "5411ac0f5d",
+     "TypeScript",
+     6266
+    ],
+    [
+     "543140efa5",
+     "TypeScript",
+     956
+    ],
+    [
+     "5440d13e15",
+     "Kotlin",
+     7242
+    ],
+    [
+     "5564fcaa79",
+     "TypeScript",
+     116
+    ],
+    [
+     "55672f4771",
+     "Kotlin",
+     3629
+    ],
+    [
+     "556971af55",
+     "TypeScript",
+     2156
+    ],
+    [
+     "5852c84585",
+     "TypeScript",
+     324
+    ],
+    [
+     "589eabb93b",
+     "Kotlin",
+     2059
+    ],
+    [
+     "58a50c30dc",
+     "TypeScript",
+     62
+    ],
+    [
+     "59706e7368",
+     "CSS",
+     811
+    ],
+    [
+     "5a0e2b92ee",
+     "TypeScript",
+     471
+    ],
+    [
+     "5a27e29c57",
+     "TypeScript",
+     279
+    ],
+    [
+     "5c0c91fba3",
+     "Kotlin",
+     3955
+    ],
+    [
+     "5c5c2395ee",
+     "Kotlin",
+     343
+    ],
+    [
+     "5c899c31e3",
+     "TypeScript",
+     1298
+    ],
+    [
+     "5e236bd995",
+     "Kotlin",
+     1075
+    ],
+    [
+     "5e3182734f",
+     "TypeScript",
+     5590
+    ],
+    [
+     "5e6c530ca5",
+     "TypeScript",
+     629
+    ],
+    [
+     "5e813f6115",
+     "TypeScript",
+     589
+    ],
+    [
+     "5f9eeb6ad7",
+     "TypeScript",
+     3119
+    ],
+    [
+     "5fb53ffd2b",
+     "TypeScript",
+     289
+    ],
+    [
+     "5fce8beb95",
+     "TypeScript",
+     270
+    ],
+    [
+     "5fe02f681b",
+     "TypeScript",
+     4746
+    ],
+    [
+     "60382a4cab",
+     "Kotlin",
+     719
+    ],
+    [
+     "60711e5800",
+     "Kotlin",
+     1218
+    ],
+    [
+     "61dded66b2",
+     "TypeScript",
+     3133
+    ],
+    [
+     "62314abe7b",
+     "TypeScript",
+     83
+    ],
+    [
+     "632a34b11c",
+     "TypeScript",
+     1786
+    ],
+    [
+     "63783e9a8e",
+     "TypeScript",
+     1470
+    ],
+    [
+     "64b502080c",
+     "Kotlin",
+     2058
+    ],
+    [
+     "6517bb65f4",
+     "TypeScript",
+     1113
+    ],
+    [
+     "6596acbd76",
+     "Kotlin",
+     665
+    ],
+    [
+     "660db006fb",
+     "Kotlin",
+     4346
+    ],
+    [
+     "661886346c",
+     "TypeScript",
+     1750
+    ],
+    [
+     "6744804db6",
+     "Kotlin",
+     27341
+    ],
+    [
+     "67ac0d4c4b",
+     "TypeScript",
+     1542
+    ],
+    [
+     "68af5827b2",
+     "Kotlin",
+     363
+    ],
+    [
+     "68c1ca7e52",
+     "Kotlin",
+     5319
+    ],
+    [
+     "68ceef3b42",
+     "Kotlin",
+     18467
+    ],
+    [
+     "696d8e2f02",
+     "TypeScript",
+     8213
+    ],
+    [
+     "69b7d08651",
+     "TypeScript",
+     1110
+    ],
+    [
+     "69c110e360",
+     "TypeScript",
+     2992
+    ],
+    [
+     "69ffbcb3c7",
+     "Kotlin",
+     2867
+    ],
+    [
+     "6a634ac90d",
+     "Kotlin",
+     1153
+    ],
+    [
+     "6b2ae0594f",
+     "TypeScript",
+     3280
+    ],
+    [
+     "6c46e43ce4",
+     "TypeScript",
+     2453
+    ],
+    [
+     "6e48d13fc7",
+     "Kotlin",
+     811
+    ],
+    [
+     "6ea7614aa2",
+     "TypeScript",
+     1512
+    ],
+    [
+     "6f35e55d4a",
+     "TypeScript",
+     2141
+    ],
+    [
+     "6f37ea9711",
+     "Kotlin",
+     719
+    ],
+    [
+     "6ffec4d23f",
+     "TypeScript",
+     122
+    ],
+    [
+     "7000674af5",
+     "TypeScript",
+     2405
+    ],
+    [
+     "7086ae3d89",
+     "Kotlin",
+     622
+    ],
+    [
+     "70f4e23c40",
+     "TypeScript",
+     1835
+    ],
+    [
+     "719a180126",
+     "Kotlin",
+     176
+    ],
+    [
+     "726869697d",
+     "TypeScript",
+     2002
+    ],
+    [
+     "72ffe218f0",
+     "TypeScript",
+     4353
+    ],
+    [
+     "73f524e316",
+     "TypeScript",
+     1650
+    ],
+    [
+     "73fb59b5ac",
+     "TypeScript",
+     110
+    ],
+    [
+     "74072db5b9",
+     "TypeScript",
+     2006
+    ],
+    [
+     "7409854fc6",
+     "Kotlin",
+     144
+    ],
+    [
+     "75417df1c0",
+     "TypeScript",
+     2105
+    ],
+    [
+     "76bc3c7d34",
+     "Kotlin",
+     791
+    ],
+    [
+     "7836ed1493",
+     "Kotlin",
+     26321
+    ],
+    [
+     "78b57b4784",
+     "TypeScript",
+     1130
+    ],
+    [
+     "792abc19bb",
+     "Kotlin",
+     2033
+    ],
+    [
+     "79620cabfb",
+     "TypeScript",
+     321
+    ],
+    [
+     "79965b292c",
+     "TypeScript",
+     4422
+    ],
+    [
+     "79993c8042",
+     "Kotlin",
+     5171
+    ],
+    [
+     "7b8cb8daf4",
+     "Kotlin",
+     400
+    ],
+    [
+     "7cf345c497",
+     "TypeScript",
+     685
+    ],
+    [
+     "7df8f77810",
+     "TypeScript",
+     1147
+    ],
+    [
+     "7f14da3f86",
+     "Kotlin",
+     1189
+    ],
+    [
+     "800f45d7c8",
+     "TypeScript",
+     2691
+    ],
+    [
+     "8045488312",
+     "TypeScript",
+     394
+    ],
+    [
+     "80c4af9a44",
+     "TypeScript",
+     546
+    ],
+    [
+     "80e5b5f4ac",
+     "Kotlin",
+     28811
+    ],
+    [
+     "81606c2027",
+     "TypeScript",
+     70
+    ],
+    [
+     "822fbb6ded",
+     "TypeScript",
+     2606
+    ],
+    [
+     "82a7ba7838",
+     "TypeScript",
+     821
+    ],
+    [
+     "82e1c40487",
+     "TypeScript",
+     3083
+    ],
+    [
+     "847b60ffc0",
+     "TypeScript",
+     543
+    ],
+    [
+     "84b36060da",
+     "Kotlin",
+     10407
+    ],
+    [
+     "84b475a9d2",
+     "Kotlin",
+     1937
+    ],
+    [
+     "84f4c13380",
+     "Kotlin",
+     241
+    ],
+    [
+     "8523a4b4fd",
+     "TypeScript",
+     1236
+    ],
+    [
+     "864843940f",
+     "Kotlin",
+     1725
+    ],
+    [
+     "86596f9c7e",
+     "TypeScript",
+     1169
+    ],
+    [
+     "86d85dd251",
+     "TypeScript",
+     717
+    ],
+    [
+     "88afac3eea",
+     "Kotlin",
+     941
+    ],
+    [
+     "89c870dca0",
+     "TypeScript",
+     2248
+    ],
+    [
+     "8a2dce7211",
+     "TypeScript",
+     2341
+    ],
+    [
+     "8b30b42774",
+     "TypeScript",
+     1690
+    ],
+    [
+     "8c7323a043",
+     "TypeScript",
+     1686
+    ],
+    [
+     "8d0ac530de",
+     "TypeScript",
+     347
+    ],
+    [
+     "8dd0ab4d70",
+     "TypeScript",
+     2983
+    ],
+    [
+     "8dd5e5789c",
+     "TypeScript",
+     860
+    ],
+    [
+     "8ee481ee63",
+     "Kotlin",
+     7201
+    ],
+    [
+     "8f8b68c23c",
+     "TypeScript",
+     146
+    ],
+    [
+     "8fa910671a",
+     "TypeScript",
+     137
+    ],
+    [
+     "8fc5a1b5cb",
+     "Kotlin",
+     12356
+    ],
+    [
+     "9033ae2cb6",
+     "Kotlin",
+     4076
+    ],
+    [
+     "90b77a40d8",
+     "TypeScript",
+     1485
+    ],
+    [
+     "90c068302e",
+     "TypeScript",
+     166
+    ],
+    [
+     "918ac371bb",
+     "TypeScript",
+     152
+    ],
+    [
+     "93647f113e",
+     "TypeScript",
+     702
+    ],
+    [
+     "93b8f70ac8",
+     "Kotlin",
+     3756
+    ],
+    [
+     "93f8e10a90",
+     "TypeScript",
+     413
+    ],
+    [
+     "9451e9bb9b",
+     "TypeScript",
+     357
+    ],
+    [
+     "94b0791672",
+     "Kotlin",
+     8487
+    ],
+    [
+     "94c23e73da",
+     "TypeScript",
+     555
+    ],
+    [
+     "951c629bc5",
+     "Kotlin",
+     1916
+    ],
+    [
+     "956b70c1ce",
+     "Kotlin",
+     289
+    ],
+    [
+     "95881b062a",
+     "TypeScript",
+     1557
+    ],
+    [
+     "96b919085c",
+     "TypeScript",
+     236
+    ],
+    [
+     "9701b5b60b",
+     "TypeScript",
+     1107
+    ],
+    [
+     "976044d081",
+     "TypeScript",
+     1101
+    ],
+    [
+     "9783f97b48",
+     "Kotlin",
+     1178
+    ],
+    [
+     "9795563e06",
+     "TypeScript",
+     2610
+    ],
+    [
+     "97e15465c9",
+     "Kotlin",
+     2607
+    ],
+    [
+     "98096c36e0",
+     "TypeScript",
+     1232
+    ],
+    [
+     "984d274043",
+     "TypeScript",
+     800
+    ],
+    [
+     "99eda6285d",
+     "Kotlin",
+     492
+    ],
+    [
+     "9aacc05fec",
+     "Kotlin",
+     1124
+    ],
+    [
+     "9b2e6a9347",
+     "Kotlin",
+     13503
+    ],
+    [
+     "9cf1b57d57",
+     "TypeScript",
+     35947
+    ],
+    [
+     "9d7ac8acc1",
+     "TypeScript",
+     2504
+    ],
+    [
+     "9e38bd0093",
+     "TypeScript",
+     1132
+    ],
+    [
+     "9efe9fed28",
+     "TypeScript",
+     4003
+    ],
+    [
+     "9f12177eb6",
+     "Kotlin",
+     270
+    ],
+    [
+     "9ff0857eca",
+     "TypeScript",
+     278
+    ],
+    [
+     "a0304c1c59",
+     "TypeScript",
+     56
+    ],
+    [
+     "a12b0e6647",
+     "HTML",
+     478
+    ],
+    [
+     "a1b3c467bf",
+     "TypeScript",
+     3123
+    ],
+    [
+     "a21a3ab051",
+     "Kotlin",
+     13598
+    ],
+    [
+     "a21c0577be",
+     "TypeScript",
+     2271
+    ],
+    [
+     "a2223d6bd7",
+     "TypeScript",
+     369
+    ],
+    [
+     "a34976efb2",
+     "Kotlin",
+     1260
+    ],
+    [
+     "a4f561e43b",
+     "TypeScript",
+     143
+    ],
+    [
+     "a50162de93",
+     "TypeScript",
+     1716
+    ],
+    [
+     "a50cc6865a",
+     "TypeScript",
+     309
+    ],
+    [
+     "a5c01de202",
+     "TypeScript",
+     164
+    ],
+    [
+     "a5e5f860bf",
+     "Kotlin",
+     2270
+    ],
+    [
+     "a6062f456f",
+     "TypeScript",
+     278
+    ],
+    [
+     "a672feef59",
+     "TypeScript",
+     623
+    ],
+    [
+     "a73e482397",
+     "TypeScript",
+     1566
+    ],
+    [
+     "a74c249489",
+     "Kotlin",
+     1639
+    ],
+    [
+     "a77b10cac2",
+     "Kotlin",
+     21099
+    ],
+    [
+     "a792ebc3d1",
+     "Kotlin",
+     482
+    ],
+    [
+     "a820088894",
+     "TypeScript",
+     542
+    ],
+    [
+     "a82487f209",
+     "TypeScript",
+     1182
+    ],
+    [
+     "a835708c07",
+     "Kotlin",
+     5038
+    ],
+    [
+     "a8f323f64b",
+     "TypeScript",
+     10372
+    ],
+    [
+     "a8ff307d61",
+     "TypeScript",
+     31
+    ],
+    [
+     "a953c5a894",
+     "TypeScript",
+     506
+    ],
+    [
+     "a9fc9bd7b3",
+     "TypeScript",
+     201
+    ],
+    [
+     "aa403e4965",
+     "Kotlin",
+     15652
+    ],
+    [
+     "aadcb7e6b5",
+     "Kotlin",
+     4908
+    ],
+    [
+     "ab389af84d",
+     "TypeScript",
+     138
+    ],
+    [
+     "abf06215ed",
+     "Kotlin",
+     2299
+    ],
+    [
+     "ac5ca5cd8e",
+     "Kotlin",
+     2440
+    ],
+    [
+     "acbff57248",
+     "Kotlin",
+     1610
+    ],
+    [
+     "ace4419eb5",
+     "TypeScript",
+     284
+    ],
+    [
+     "ad43d472f1",
+     "TypeScript",
+     157
+    ],
+    [
+     "ad76a8827f",
+     "TypeScript",
+     357
+    ],
+    [
+     "adf29f375f",
+     "Kotlin",
+     6224
+    ],
+    [
+     "af43a96d66",
+     "TypeScript",
+     1247
+    ],
+    [
+     "afdfd8ded6",
+     "Kotlin",
+     397
+    ],
+    [
+     "b0264596a5",
+     "TypeScript",
+     64
+    ],
+    [
+     "b05b79fc00",
+     "TypeScript",
+     1142
+    ],
+    [
+     "b1ec26fcb6",
+     "TypeScript",
+     66
+    ],
+    [
+     "b202c2f84e",
+     "TypeScript",
+     931
+    ],
+    [
+     "b256bdb916",
+     "TypeScript",
+     782
+    ],
+    [
+     "b35aeb8123",
+     "TypeScript",
+     620
+    ],
+    [
+     "b3abab91f1",
+     "TypeScript",
+     2397
+    ],
+    [
+     "b3eabaf8ed",
+     "TypeScript",
+     17002
+    ],
+    [
+     "b47d8d7eae",
+     "TypeScript",
+     1297
+    ],
+    [
+     "b4a542edfa",
+     "TypeScript",
+     140
+    ],
+    [
+     "b4dd81f94c",
+     "Kotlin",
+     39024
+    ],
+    [
+     "b50c9bc380",
+     "TypeScript",
+     441
+    ],
+    [
+     "b51f508ccf",
+     "Kotlin",
+     1352
+    ],
+    [
+     "b5352e2259",
+     "TypeScript",
+     378
+    ],
+    [
+     "b592e722df",
+     "TypeScript",
+     748
+    ],
+    [
+     "b6085a3bff",
+     "TypeScript",
+     2715
+    ],
+    [
+     "b7015967b9",
+     "Kotlin",
+     29176
+    ],
+    [
+     "b81bae4331",
+     "TypeScript",
+     1066
+    ],
+    [
+     "b87b3b95aa",
+     "TypeScript",
+     643
+    ],
+    [
+     "b9330684b8",
+     "TypeScript",
+     943
+    ],
+    [
+     "b97151b7c0",
+     "Kotlin",
+     670
+    ],
+    [
+     "b9e3f4044c",
+     "Kotlin",
+     271
+    ],
+    [
+     "b9fd3bc6fc",
+     "TypeScript",
+     718
+    ],
+    [
+     "ba6dc9fee1",
+     "TypeScript",
+     350
+    ],
+    [
+     "baac970314",
+     "Kotlin",
+     1784
+    ],
+    [
+     "badbc2b3f9",
+     "Kotlin",
+     18672
+    ],
+    [
+     "bbd916970f",
+     "TypeScript",
+     464
+    ],
+    [
+     "bdc8e49f99",
+     "TypeScript",
+     1234
+    ],
+    [
+     "be0194a9e4",
+     "TypeScript",
+     1873
+    ],
+    [
+     "bf0806069c",
+     "TypeScript",
+     1043
+    ],
+    [
+     "bfcd7bdc21",
+     "Kotlin",
+     1509
+    ],
+    [
+     "c02b86e01f",
+     "TypeScript",
+     890
+    ],
+    [
+     "c0c6ff98f3",
+     "TypeScript",
+     1206
+    ],
+    [
+     "c373b663d8",
+     "TypeScript",
+     310
+    ],
+    [
+     "c37487bb50",
+     "Kotlin",
+     5035
+    ],
+    [
+     "c3ad8f599d",
+     "TypeScript",
+     198
+    ],
+    [
+     "c3c69e252e",
+     "Kotlin",
+     270
+    ],
+    [
+     "c3db2e3c95",
+     "TypeScript",
+     2492
+    ],
+    [
+     "c436f9f0a8",
+     "Kotlin",
+     2380
+    ],
+    [
+     "c43b2085c7",
+     "Kotlin",
+     16856
+    ],
+    [
+     "c52426f9fa",
+     "TypeScript",
+     2392
+    ],
+    [
+     "c531680b96",
+     "Kotlin",
+     1306
+    ],
+    [
+     "c575280b94",
+     "TypeScript",
+     33
+    ],
+    [
+     "c6561fe89a",
+     "Kotlin",
+     375
+    ],
+    [
+     "c694463dec",
+     "TypeScript",
+     138
+    ],
+    [
+     "c72596485e",
+     "TypeScript",
+     2023
+    ],
+    [
+     "c7db6ce9c0",
+     "Kotlin",
+     2532
+    ],
+    [
+     "c8e5a40125",
+     "TypeScript",
+     1514
+    ],
+    [
+     "c9457648ea",
+     "Kotlin",
+     1101
+    ],
+    [
+     "c9dfc19d46",
+     "TypeScript",
+     3366
+    ],
+    [
+     "c9e1b2ceda",
+     "TypeScript",
+     261
+    ],
+    [
+     "ca4de96c6c",
+     "Kotlin",
+     31366
+    ],
+    [
+     "ca85e3855e",
+     "Kotlin",
+     3261
+    ],
+    [
+     "cadccc3f71",
+     "TypeScript",
+     158
+    ],
+    [
+     "cb2225a875",
+     "Kotlin",
+     19106
+    ],
+    [
+     "cb3fda5a13",
+     "Kotlin",
+     618
+    ],
+    [
+     "cc1e501a6d",
+     "TypeScript",
+     1523
+    ],
+    [
+     "ccbd41df75",
+     "TypeScript",
+     874
+    ],
+    [
+     "ce2d16bfac",
+     "Kotlin",
+     2013
+    ],
+    [
+     "cf1e02ef6a",
+     "TypeScript",
+     10317
+    ],
+    [
+     "cf9e9ffbd1",
+     "TypeScript",
+     766
+    ],
+    [
+     "d1c5ec78cf",
+     "Kotlin",
+     2848
+    ],
+    [
+     "d2244544de",
+     "TypeScript",
+     1541
+    ],
+    [
+     "d272a843ea",
+     "Kotlin",
+     43955
+    ],
+    [
+     "d29a85f11a",
+     "TypeScript",
+     141
+    ],
+    [
+     "d34671d283",
+     "TypeScript",
+     249
+    ],
+    [
+     "d4aa346e9d",
+     "Kotlin",
+     1881
+    ],
+    [
+     "d4acccb671",
+     "Kotlin",
+     690
+    ],
+    [
+     "d55ee5a9a6",
+     "TypeScript",
+     356
+    ],
+    [
+     "d7173f292c",
+     "TypeScript",
+     1393
+    ],
+    [
+     "d8b821eeaf",
+     "Kotlin",
+     6833
+    ],
+    [
+     "d8f452ed2f",
+     "TypeScript",
+     3757
+    ],
+    [
+     "d972119295",
+     "Kotlin",
+     7788
+    ],
+    [
+     "d98ae58add",
+     "TypeScript",
+     72
+    ],
+    [
+     "da7fa9f1a6",
+     "Kotlin",
+     37159
+    ],
+    [
+     "db0f1bb030",
+     "TypeScript",
+     322
+    ],
+    [
+     "dbb9494507",
+     "TypeScript",
+     616
+    ],
+    [
+     "dc10943575",
+     "TypeScript",
+     381
+    ],
+    [
+     "dc5766f3bf",
+     "TypeScript",
+     1768
+    ],
+    [
+     "de403bf520",
+     "Kotlin",
+     3621
+    ],
+    [
+     "df285490a1",
+     "Python",
+     0
+    ],
+    [
+     "df43fa6f51",
+     "TypeScript",
+     2987
+    ],
+    [
+     "dfb3ac4a8d",
+     "TypeScript",
+     131
+    ],
+    [
+     "dfe7dedb0c",
+     "Kotlin",
+     3236
+    ],
+    [
+     "e087e5d08d",
+     "TypeScript",
+     771
+    ],
+    [
+     "e1190bdb7b",
+     "TypeScript",
+     2196
+    ],
+    [
+     "e1678ad906",
+     "TypeScript",
+     246
+    ],
+    [
+     "e18654f4b9",
+     "Kotlin",
+     273
+    ],
+    [
+     "e1dafe7fa3",
+     "TypeScript",
+     3878
+    ],
+    [
+     "e281a3ebd6",
+     "TypeScript",
+     1162
+    ],
+    [
+     "e2db48aa6b",
+     "Kotlin",
+     325
+    ],
+    [
+     "e341c0caee",
+     "Kotlin",
+     1086
+    ],
+    [
+     "e3a9dffd78",
+     "TypeScript",
+     1245
+    ],
+    [
+     "e3d818d348",
+     "TypeScript",
+     1172
+    ],
+    [
+     "e46734213a",
+     "TypeScript",
+     537
+    ],
+    [
+     "e4684abf14",
+     "TypeScript",
+     64
+    ],
+    [
+     "e5639891ab",
+     "TypeScript",
+     264
+    ],
+    [
+     "e56c553ab1",
+     "Kotlin",
+     5828
+    ],
+    [
+     "e5c9d15ce0",
+     "Kotlin",
+     281
+    ],
+    [
+     "e708605055",
+     "TypeScript",
+     9552
+    ],
+    [
+     "e7b0e8663b",
+     "TypeScript",
+     586
+    ],
+    [
+     "e871efde05",
+     "Kotlin",
+     373
+    ],
+    [
+     "e963cc76b8",
+     "TypeScript",
+     2127
+    ],
+    [
+     "ea85bf6950",
+     "TypeScript",
+     551
+    ],
+    [
+     "ead9d38e57",
+     "Kotlin",
+     1841
+    ],
+    [
+     "eb3761cddf",
+     "TypeScript",
+     3194
+    ],
+    [
+     "ec744ad81b",
+     "TypeScript",
+     1253
+    ],
+    [
+     "ec9d9b70f0",
+     "TypeScript",
+     725
+    ],
+    [
+     "ed774f4a7e",
+     "TypeScript",
+     2297
+    ],
+    [
+     "ee85662a81",
+     "TypeScript",
+     250
+    ],
+    [
+     "ef5a90fd36",
+     "JavaScript",
+     719
+    ],
+    [
+     "efc5f82bb3",
+     "TypeScript",
+     783
+    ],
+    [
+     "efce512763",
+     "TypeScript",
+     1087
+    ],
+    [
+     "f01cfe93d7",
+     "TypeScript",
+     477
+    ],
+    [
+     "f033e336bd",
+     "TypeScript",
+     127
+    ],
+    [
+     "f2f21c4b8c",
+     "TypeScript",
+     2065
+    ],
+    [
+     "f3b80b4d92",
+     "Kotlin",
+     1039
+    ],
+    [
+     "f45246c3ee",
+     "TypeScript",
+     2859
+    ],
+    [
+     "f46cbe027b",
+     "TypeScript",
+     2637
+    ],
+    [
+     "f51c9a1fcc",
+     "TypeScript",
+     243
+    ],
+    [
+     "f558c06c84",
+     "Kotlin",
+     1601
+    ],
+    [
+     "f66b18b192",
+     "TypeScript",
+     3512
+    ],
+    [
+     "f6b463e019",
+     "TypeScript",
+     326
+    ],
+    [
+     "f7a4cf98ca",
+     "TypeScript",
+     8950
+    ],
+    [
+     "f7c5b106c6",
+     "Kotlin",
+     20158
+    ],
+    [
+     "f7f0e1e87a",
+     "Kotlin",
+     1963
+    ],
+    [
+     "f7f122efc3",
+     "Python",
+     5034
+    ],
+    [
+     "f828e87773",
+     "TypeScript",
+     777
+    ],
+    [
+     "f82e73a499",
+     "TypeScript",
+     1356
+    ],
+    [
+     "f8fe2c0e10",
+     "Kotlin",
+     3757
+    ],
+    [
+     "f917702eab",
+     "TypeScript",
+     929
+    ],
+    [
+     "f947bcd0e9",
+     "TypeScript",
+     357
+    ],
+    [
+     "fb0859c548",
+     "Kotlin",
+     2611
+    ],
+    [
+     "fc12045598",
+     "TypeScript",
+     1649
+    ],
+    [
+     "fc90e124d3",
+     "Kotlin",
+     15711
+    ],
+    [
+     "fcb8d4e52d",
+     "Kotlin",
+     952
+    ],
+    [
+     "feb22d8288",
+     "TypeScript",
+     384
+    ],
+    [
+     "ff255410f4",
+     "TypeScript",
+     2535
+    ],
+    [
+     "ff5d3e7f8b",
+     "Kotlin",
+     3137
+    ]
+   ],
+   "commits": [
+    {
+     "sha": "bcf056db520cdc43d23b3b9bd670334dcc361b3e",
+     "date": "2026-12-17T18:52:58Z",
+     "added": 0,
+     "changed": 0
+    },
+    {
+     "sha": "7e75df32e2ba1a8e57ac4c549bc1108c4cf6ab39",
+     "date": "2026-12-17T18:55:51Z",
+     "added": 0,
+     "changed": 0
+    },
+    {
+     "sha": "7054fd781a9699dac94711ceecb1cae2b6ea6046",
+     "date": "2026-12-17T19:17:06Z",
+     "added": 0,
+     "changed": 0
+    },
+    {
+     "sha": "b68227074c094a2260c1c0e8469227eb76623cf8",
+     "date": "2026-12-17T19:17:56Z",
+     "added": 0,
+     "changed": 0
+    },
+    {
+     "sha": "ada0b283f0b04df6e052e31d3a6adb07c8f3c825",
+     "date": "2026-12-22T21:07:33Z",
+     "added": 26028,
+     "changed": 26028
+    },
+    {
+     "sha": "6b212878d46c2cfbf691d4087211ce39777983dc",
+     "date": "2026-12-22T21:09:48Z",
+     "added": 0,
+     "changed": 0
+    },
+    {
+     "sha": "7e4fa91a5c3772e7f33e99c9e1f5b54c9f4a3696",
+     "date": "2026-12-24T17:39:15Z",
+     "added": 0,
+     "changed": 0
+    }
+   ],
+   "total_commits": 13
+  },
+  {
+   "repo": "mo7ammednabil/Algorithm-design",
+   "url": "https://github.com/mo7ammednabil/Algorithm-design",
+   "name": "Algorithm Design",
+   "description": "",
+   "own": true,
+   "android": false,
+   "tech": [],
+   "languages": {
+    "C++": 18074
+   },
+   "files": [
+    [
+     "28cf4164d3",
+     "C++",
+     4757
+    ],
+    [
+     "682a50d19e",
+     "C++",
+     12589
+    ],
+    [
+     "76dcf18592",
+     "C++",
+     142
+    ],
+    [
+     "d5c99a5332",
+     "C++",
+     586
+    ]
+   ],
+   "commits": [
+    {
+     "sha": "3504bb929e5cdf490c12cbe39dd79682f7ba3adf",
+     "date": "2026-12-22T22:02:21Z",
+     "added": 533,
+     "changed": 533
+    },
+    {
+     "sha": "c3d5a19c88bd63442610dffd818f75946040613d",
+     "date": "2026-12-24T14:32:13Z",
+     "added": 1,
+     "changed": 1
+    },
+    {
+     "sha": "39acab0b70b4666464dc074472b2318952a250ff",
+     "date": "2026-12-24T14:32:17Z",
+     "added": 31,
+     "changed": 31
+    },
+    {
+     "sha": "cbb615bda19f543e818f642828401cc36554aedb",
+     "date": "2026-12-24T14:32:21Z",
+     "added": 17,
+     "changed": 19
+    },
+    {
+     "sha": "cd699270da6ac076b982c6839ddcd4f44e4022d1",
+     "date": "2026-12-24T14:32:24Z",
+     "added": 0,
+     "changed": 0
+    }
+   ],
+   "total_commits": 5
+  },
+  {
+   "repo": "mo7ammednabil/SAKANAK-APP",
+   "url": "https://github.com/mo7ammednabil/SAKANAK-APP",
+   "name": "Sakanak",
+   "description": "",
+   "own": true,
+   "android": true,
+   "tech": [
+    "Jetpack Compose",
+    "MVVM",
+    "Navigation",
+    "Retrofit",
+    "OkHttp",
+    "DataStore",
+    "Coil",
+    "Coroutines"
+   ],
+   "languages": {
+    "Kotlin": 1036718
+   },
+   "files": [
+    [
+     "0169c34b54",
+     "Kotlin",
+     811
+    ],
+    [
+     "03fcc487ce",
+     "Kotlin",
+     719
+    ],
+    [
+     "061def0d73",
+     "Kotlin",
+     1999
+    ],
+    [
+     "0643671b0b",
+     "Kotlin",
+     1725
+    ],
+    [
+     "089ee3b649",
+     "Kotlin",
+     2848
+    ],
+    [
+     "0961ac18b9",
+     "Kotlin",
+     4405
+    ],
+    [
+     "0a749e0c47",
+     "Kotlin",
+     2278
+    ],
+    [
+     "0e05385bd8",
+     "Kotlin",
+     3629
+    ],
+    [
+     "0e233188ab",
+     "Kotlin",
+     665
+    ],
+    [
+     "0e5edb6631",
+     "Kotlin",
+     1986
+    ],
+    [
+     "0e79139699",
+     "Kotlin",
+     12935
+    ],
+    [
+     "10cfaaa0b5",
+     "Kotlin",
+     1101
+    ],
+    [
+     "1115243f9b",
+     "Kotlin",
+     37159
+    ],
+    [
+     "124920a9eb",
+     "Kotlin",
+     5258
+    ],
+    [
+     "1330f06a39",
+     "Kotlin",
+     492
+    ],
+    [
+     "179a4b1a59",
+     "Kotlin",
+     281
+    ],
+    [
+     "18cc628020",
+     "Kotlin",
+     941
+    ],
+    [
+     "18d7156067",
+     "Kotlin",
+     622
+    ],
+    [
+     "1914ccbcdd",
+     "Kotlin",
+     15711
+    ],
+    [
+     "191d015ca8",
+     "Kotlin",
+     23206
+    ],
+    [
+     "1bcfefaa7e",
+     "Kotlin",
+     719
+    ],
+    [
+     "1dc0c74ecc",
+     "Kotlin",
+     1075
+    ],
+    [
+     "23e71fe062",
+     "Kotlin",
+     21099
+    ],
+    [
+     "2424d5fb4f",
+     "Kotlin",
+     343
+    ],
+    [
+     "2465782dd6",
+     "Kotlin",
+     21691
+    ],
+    [
+     "28a7bac438",
+     "Kotlin",
+     6224
+    ],
+    [
+     "2ab848e636",
+     "Kotlin",
+     16856
+    ],
+    [
+     "2acad00e3f",
+     "Kotlin",
+     2270
+    ],
+    [
+     "2e7732c755",
+     "Kotlin",
+     3236
+    ],
+    [
+     "30e16d550a",
+     "Kotlin",
+     775
+    ],
+    [
+     "313538a681",
+     "Kotlin",
+     3137
+    ],
+    [
+     "3210680ebc",
+     "Kotlin",
+     3621
+    ],
+    [
+     "32355af3a1",
+     "Kotlin",
+     928
+    ],
+    [
+     "323eddd851",
+     "Kotlin",
+     12356
+    ],
+    [
+     "32c9ef67c7",
+     "Kotlin",
+     1124
+    ],
+    [
+     "334dbec4ea",
+     "Kotlin",
+     21602
+    ],
+    [
+     "33ac0284f3",
+     "Kotlin",
+     1171
+    ],
+    [
+     "33b888a80f",
+     "Kotlin",
+     356
+    ],
+    [
+     "3777e561c4",
+     "Kotlin",
+     289
+    ],
+    [
+     "39f076ca13",
+     "Kotlin",
+     375
+    ],
+    [
+     "3ac55ae956",
+     "Kotlin",
+     2299
+    ],
+    [
+     "3d535bc349",
+     "Kotlin",
+     5171
+    ],
+    [
+     "45a91fe1ed",
+     "Kotlin",
+     8487
+    ],
+    [
+     "4900bd2d31",
+     "Kotlin",
+     1739
+    ],
+    [
+     "4d463be45c",
+     "Kotlin",
+     13598
+    ],
+    [
+     "4dbade302e",
+     "Kotlin",
+     2013
+    ],
+    [
+     "4fa355cbdd",
+     "Kotlin",
+     6145
+    ],
+    [
+     "4fcaba3104",
+     "Kotlin",
+     1639
+    ],
+    [
+     "514e9a3ccd",
+     "Kotlin",
+     5319
+    ],
+    [
+     "5248dd7118",
+     "Kotlin",
+     2532
+    ],
+    [
+     "526be94190",
+     "Kotlin",
+     343
+    ],
+    [
+     "53df942950",
+     "Kotlin",
+     17068
+    ],
+    [
+     "540beed61d",
+     "Kotlin",
+     24748
+    ],
+    [
+     "55cc8d6275",
+     "Kotlin",
+     7629
+    ],
+    [
+     "55f47e6095",
+     "Kotlin",
+     893
+    ],
+    [
+     "56245188f1",
+     "Kotlin",
+     3868
+    ],
+    [
+     "5642708d27",
+     "Kotlin",
+     18672
+    ],
+    [
+     "58ae816a98",
+     "Kotlin",
+     2711
+    ],
+    [
+     "58e94c5d0f",
+     "Kotlin",
+     3278
+    ],
+    [
+     "5ad9487c76",
+     "Kotlin",
+     1260
+    ],
+    [
+     "5b16c20960",
+     "Kotlin",
+     31366
+    ],
+    [
+     "5e086b96a1",
+     "Kotlin",
+     69550
+    ],
+    [
+     "5f975611bb",
+     "Kotlin",
+     1178
+    ],
+    [
+     "6124278ff2",
+     "Kotlin",
+     8638
+    ],
+    [
+     "62835e899f",
+     "Kotlin",
+     1937
+    ],
+    [
+     "657f67e565",
+     "Kotlin",
+     1601
+    ],
+    [
+     "67af68c9b8",
+     "Kotlin",
+     670
+    ],
+    [
+     "69571813c2",
+     "Kotlin",
+     1963
+    ],
+    [
+     "69ad50b426",
+     "Kotlin",
+     258
+    ],
+    [
+     "6c998df50f",
+     "Kotlin",
+     645
+    ],
+    [
+     "713e16f4f9",
+     "Kotlin",
+     176
+    ],
+    [
+     "74847ad149",
+     "Kotlin",
+     2838
+    ],
+    [
+     "749edfcc96",
+     "Kotlin",
+     618
+    ],
+    [
+     "7705d10d56",
+     "Kotlin",
+     10533
+    ],
+    [
+     "7f4a25132b",
+     "Kotlin",
+     2871
+    ],
+    [
+     "80137f9202",
+     "Kotlin",
+     3757
+    ],
+    [
+     "81681e705a",
+     "Kotlin",
+     4908
+    ],
+    [
+     "8172d664a8",
+     "Kotlin",
+     6573
+    ],
+    [
+     "82cfd751c2",
+     "Kotlin",
+     3291
+    ],
+    [
+     "8517d03fff",
+     "Kotlin",
+     6647
+    ],
+    [
+     "86951c4f21",
+     "Kotlin",
+     1086
+    ],
+    [
+     "87e72ffb13",
+     "Kotlin",
+     7201
+    ],
+    [
+     "8acf63b86e",
+     "Kotlin",
+     3261
+    ],
+    [
+     "8b6e6208cf",
+     "Kotlin",
+     989
+    ],
+    [
+     "8bce262aaa",
+     "Kotlin",
+     7244
+    ],
+    [
+     "8c4c94816f",
+     "Kotlin",
+     144
+    ],
+    [
+     "8d6fa8770a",
+     "Kotlin",
+     2380
+    ],
+    [
+     "8e17fd7004",
+     "Kotlin",
+     6833
+    ],
+    [
+     "8e50642f4c",
+     "Kotlin",
+     2059
+    ],
+    [
+     "8e61b13385",
+     "Kotlin",
+     1784
+    ],
+    [
+     "8ea891d4a9",
+     "Kotlin",
+     3756
+    ],
+    [
+     "900b292a16",
+     "Kotlin",
+     2306
+    ],
+    [
+     "904128b922",
+     "Kotlin",
+     647
+    ],
+    [
+     "93092e4e91",
+     "Kotlin",
+     1153
+    ],
+    [
+     "93d5607076",
+     "Kotlin",
+     7614
+    ],
+    [
+     "9567fc20f4",
+     "Kotlin",
+     29176
+    ],
+    [
+     "956df5876f",
+     "Kotlin",
+     4346
+    ],
+    [
+     "95a0c6246a",
+     "Kotlin",
+     7788
+    ],
+    [
+     "95e5117bb5",
+     "Kotlin",
+     1807
+    ],
+    [
+     "96c289997b",
+     "Kotlin",
+     1189
+    ],
+    [
+     "99869c3243",
+     "Kotlin",
+     1218
+    ],
+    [
+     "9b26e1d431",
+     "Kotlin",
+     1260
+    ],
+    [
+     "9e2a1bf07b",
+     "Kotlin",
+     2867
+    ],
+    [
+     "a0429118c2",
+     "Kotlin",
+     1306
+    ],
+    [
+     "a1d590e7d2",
+     "Kotlin",
+     18467
+    ],
+    [
+     "a7d0957ab2",
+     "Kotlin",
+     43955
+    ],
+    [
+     "a840a32b6c",
+     "Kotlin",
+     482
+    ],
+    [
+     "ac99181814",
+     "Kotlin",
+     1509
+    ],
+    [
+     "b2fb108489",
+     "Kotlin",
+     15652
+    ],
+    [
+     "b31d6ee1bb",
+     "Kotlin",
+     13503
+    ],
+    [
+     "b5e156e733",
+     "Kotlin",
+     20158
+    ],
+    [
+     "b982f65f78",
+     "Kotlin",
+     273
+    ],
+    [
+     "ba01b03386",
+     "Kotlin",
+     729
+    ],
+    [
+     "bd38e6a437",
+     "Kotlin",
+     1039
+    ],
+    [
+     "bde0ee92d1",
+     "Kotlin",
+     558
+    ],
+    [
+     "be294bacf6",
+     "Kotlin",
+     952
+    ],
+    [
+     "c008b161c2",
+     "Kotlin",
+     6524
+    ],
+    [
+     "c024cf7621",
+     "Kotlin",
+     10088
+    ],
+    [
+     "c077d05e7b",
+     "Kotlin",
+     7242
+    ],
+    [
+     "c085197222",
+     "Kotlin",
+     336
+    ],
+    [
+     "c1aa6651e7",
+     "Kotlin",
+     325
+    ],
+    [
+     "c1ee827c19",
+     "Kotlin",
+     371
+    ],
+    [
+     "c20fbba7f8",
+     "Kotlin",
+     1610
+    ],
+    [
+     "c35892894b",
+     "Kotlin",
+     10407
+    ],
+    [
+     "c86796c3cd",
+     "Kotlin",
+     309
+    ],
+    [
+     "ca40f8e353",
+     "Kotlin",
+     1916
+    ],
+    [
+     "ca7574fb6c",
+     "Kotlin",
+     397
+    ],
+    [
+     "cad44fc819",
+     "Kotlin",
+     1841
+    ],
+    [
+     "cbb7cdc950",
+     "Kotlin",
+     2440
+    ],
+    [
+     "ce25ccd231",
+     "Kotlin",
+     28811
+    ],
+    [
+     "d14b23d922",
+     "Kotlin",
+     696
+    ],
+    [
+     "d2a4383452",
+     "Kotlin",
+     2611
+    ],
+    [
+     "d39c020a2e",
+     "Kotlin",
+     645
+    ],
+    [
+     "d3b353f6e0",
+     "Kotlin",
+     5828
+    ],
+    [
+     "d4a70e4429",
+     "Kotlin",
+     4076
+    ],
+    [
+     "d6f1132ea7",
+     "Kotlin",
+     2058
+    ],
+    [
+     "d73adc49bb",
+     "Kotlin",
+     270
+    ],
+    [
+     "d76d7feadc",
+     "Kotlin",
+     271
+    ],
+    [
+     "d8332ebd7d",
+     "Kotlin",
+     241
+    ],
+    [
+     "d88db0111a",
+     "Kotlin",
+     19106
+    ],
+    [
+     "d9ab35d64f",
+     "Kotlin",
+     6025
+    ],
+    [
+     "da89539d8e",
+     "Kotlin",
+     2683
+    ],
+    [
+     "db4655106f",
+     "Kotlin",
+     230
+    ],
+    [
+     "dbaf8d3ccd",
+     "Kotlin",
+     1352
+    ],
+    [
+     "dbcff70658",
+     "Kotlin",
+     270
+    ],
+    [
+     "dcf5139fbb",
+     "Kotlin",
+     5035
+    ],
+    [
+     "e0206d0450",
+     "Kotlin",
+     2033
+    ],
+    [
+     "e08b000bcf",
+     "Kotlin",
+     373
+    ],
+    [
+     "e4eba5878b",
+     "Kotlin",
+     4955
+    ],
+    [
+     "e7abfb9ec5",
+     "Kotlin",
+     26321
+    ],
+    [
+     "ec68baadbb",
+     "Kotlin",
+     400
+    ],
+    [
+     "ed0375e76e",
+     "Kotlin",
+     791
+    ],
+    [
+     "ed61b60f15",
+     "Kotlin",
+     2047
+    ],
+    [
+     "edad1c9fb3",
+     "Kotlin",
+     6306
+    ],
+    [
+     "eee9400afa",
+     "Kotlin",
+     2942
+    ],
+    [
+     "f16222490f",
+     "Kotlin",
+     6321
+    ],
+    [
+     "f3251c7827",
+     "Kotlin",
+     2607
+    ],
+    [
+     "f55d26415c",
+     "Kotlin",
+     690
+    ],
+    [
+     "f5c73a76ff",
+     "Kotlin",
+     23578
+    ],
+    [
+     "f5e6893b4c",
+     "Kotlin",
+     1881
+    ],
+    [
+     "f670c3e7d6",
+     "Kotlin",
+     2269
+    ],
+    [
+     "f77d6e1757",
+     "Kotlin",
+     8918
+    ],
+    [
+     "f7c936a96d",
+     "Kotlin",
+     3911
+    ],
+    [
+     "f866b46a0c",
+     "Kotlin",
+     5038
+    ],
+    [
+     "fa8ba2c58f",
+     "Kotlin",
+     3955
+    ],
+    [
+     "faa729a0ce",
+     "Kotlin",
+     363
+    ],
+    [
+     "fb5f58d548",
+     "Kotlin",
+     27341
+    ],
+    [
+     "fc379bf70a",
+     "Kotlin",
+     39024
+    ]
+   ],
+   "commits": [
+    {
+     "sha": "855ca68f4e8c718f612b36d325f7cb8797f039e2",
+     "date": "2026-12-06T13:05:03Z",
+     "added": 280,
+     "changed": 280
+    },
+    {
+     "sha": "694f78de108eac00bafbc8615c265535fb4a07cd",
+     "date": "2026-12-06T20:16:34Z",
+     "added": 643,
+     "changed": 720
+    },
+    {
+     "sha": "efb48995a9ee9e0d32ae2983d6b6475346fb89fb",
+     "date": "2026-12-07T09:05:59Z",
+     "added": 2559,
+     "changed": 2596
+    },
+    {
+     "sha": "9ea0fc220d7049ae99a222d946292d8c48a47bd1",
+     "date": "2026-12-08T20:59:58Z",
+     "added": 12576,
+     "changed": 12613
+    },
+    {
+     "sha": "7707a5fa56ba1743ec48f23e12fdbbb12337bf25",
+     "date": "2026-12-08T21:26:23Z",
+     "added": 0,
+     "changed": 0
+    },
+    {
+     "sha": "d4baa0bded336e18b8a3c1cb04d6ea7757134ee7",
+     "date": "2026-12-09T13:24:56Z",
+     "added": 7763,
+     "changed": 10113
+    },
+    {
+     "sha": "8e1cde511a4d961a3121bc03470062a302d6c85b",
+     "date": "2026-12-09T13:32:24Z",
+     "added": 0,
+     "changed": 0
+    },
+    {
+     "sha": "84145e08d9e8e5ff7a3c0ef6dc71b130f27afe72",
+     "date": "2026-12-09T18:25:47Z",
+     "added": 0,
+     "changed": 0
+    },
+    {
+     "sha": "ccd7cbae88dcfdaedc88164fcb5ea30aaac8f7ac",
+     "date": "2026-12-15T09:45:54Z",
+     "added": 5827,
+     "changed": 8744
+    },
+    {
+     "sha": "84b519fd78d678bc8d84109934ad9ce14aeb563a",
+     "date": "2026-12-15T11:13:33Z",
+     "added": 3160,
+     "changed": 5177
+    },
+    {
+     "sha": "4e5d02b411d795b12088c55a913c4439c095b92f",
+     "date": "2026-12-22T13:04:36Z",
+     "added": 104,
+     "changed": 191
+    },
+    {
+     "sha": "79fa69b07cb6ab58d365b8b16ad5e626ae6af525",
+     "date": "2026-12-22T20:16:26Z",
+     "added": 914,
+     "changed": 1190
+    }
+   ],
+   "total_commits": 12
+  },
+  {
+   "repo": "mo7ammednabil/DIP",
+   "url": "https://github.com/mo7ammednabil/DIP",
+   "name": "Dip",
+   "description": "",
+   "own": true,
+   "android": false,
+   "tech": [],
+   "languages": {
+    "Python": 26843,
+    "Jupyter Notebook": 26672
+   },
+   "files": [
+    [
+     "4a3dc60235",
+     "Python",
+     9190
+    ],
+    [
+     "962df197b5",
+     "Python",
+     7454
+    ],
+    [
+     "f5963f2c49",
+     "Python",
+     3823
+    ],
+    [
+     "f8cfc7817e",
+     "Python",
+     6376
+    ]
+   ],
+   "commits": [
+    {
+     "sha": "7d8d9f7569e36975651dc522c57328ca755d1a4e",
+     "date": "2026-12-16T22:03:32Z",
+     "added": 97,
+     "changed": 97
+    },
+    {
+     "sha": "ee3cc5dc74544792ee90bc3c15c47fa715ec4a8d",
+     "date": "2026-12-17T13:12:04Z",
+     "added": 176,
+     "changed": 176
+    },
+    {
+     "sha": "939ea24a2688d7093a7ab222843c2f3f4971a341",
+     "date": "2026-12-22T14:14:43Z",
+     "added": 474,
+     "changed": 479
+    },
+    {
+     "sha": "845b4d9a4df9202328acb14126c051815adf45ad",
+     "date": "2026-12-22T14:36:53Z",
+     "added": 12,
+     "changed": 26
+    }
+   ],
+   "total_commits": 4
+  },
+  {
+   "repo": "mo7ammednabil/WHACK-A-MOLE",
+   "url": "https://github.com/mo7ammednabil/WHACK-A-MOLE",
+   "name": "Whack a Mole",
+   "description": "",
+   "own": true,
+   "android": false,
+   "tech": [],
+   "languages": {
+    "C++": 16489
+   },
+   "files": [
+    [
+     "682a50d19e",
+     "C++",
+     16489
+    ]
+   ],
+   "commits": [
+    {
+     "sha": "d77d90af62199e400a9f087c9d37ab24e12f04fa",
+     "date": "2026-12-20T22:08:40Z",
+     "added": 624,
+     "changed": 624
+    }
+   ],
+   "total_commits": 1
+  },
+  {
+   "repo": "mo7ammednabil/natiga",
+   "url": "https://github.com/mo7ammednabil/natiga",
+   "name": "Natiga",
+   "description": "",
+   "own": true,
+   "android": false,
+   "tech": [],
+   "languages": {
+    "CSS": 4609,
+    "HTML": 3931,
+    "JavaScript": 3549
+   },
+   "files": [
+    [
+     "313d6864fa",
+     "JavaScript",
+     3549
+    ],
+    [
+     "46e3381e95",
+     "CSS",
+     4609
+    ],
+    [
+     "f6013a00b3",
+     "HTML",
+     3931
+    ]
+   ],
+   "commits": [
+    {
+     "sha": "0b9cf0f676ba58abfbf5a6aac1c3f5b2b1033069",
+     "date": "2026-07-28T19:22:11Z",
+     "added": 602,
+     "changed": 602
+    },
+    {
+     "sha": "f8471f51324b2878fa12aa70e4a7739cf2fd63d9",
+     "date": "2026-07-28T19:27:12Z",
+     "added": 0,
+     "changed": 0
+    },
+    {
+     "sha": "332050e0c5958cd8f5afe031e1c976398a4cac4d",
+     "date": "2026-07-28T19:28:34Z",
+     "added": 0,
+     "changed": 0
+    }
+   ],
+   "total_commits": 3
+  },
+  {
+   "repo": "mo7ammednabil/portfolio",
+   "url": "https://github.com/mo7ammednabil/portfolio",
+   "name": "Portfolio",
+   "description": "",
+   "own": true,
+   "android": false,
+   "tech": [
+    "React",
+    "Vite",
+    "Tailwind CSS",
+    "Framer Motion",
+    "Three.js"
+   ],
+   "languages": {
+    "JavaScript": 56165,
+    "CSS": 5275,
+    "HTML": 864
+   },
+   "files": [
+    [
+     "078f878bc2",
+     "JavaScript",
+     6103
+    ],
+    [
+     "07f09e5142",
+     "JavaScript",
+     3982
+    ],
+    [
+     "0918cbb76f",
+     "JavaScript",
+     1216
+    ],
+    [
+     "23e488f275",
+     "JavaScript",
+     133
+    ],
+    [
+     "30472dd7d0",
+     "JavaScript",
+     6930
+    ],
+    [
+     "36c2a7438c",
+     "JavaScript",
+     702
+    ],
+    [
+     "3f70684581",
+     "JavaScript",
+     80
+    ],
+    [
+     "4e34c29b69",
+     "JavaScript",
+     2483
+    ],
+    [
+     "4f63dc052a",
+     "JavaScript",
+     1932
+    ],
+    [
+     "57089a887b",
+     "JavaScript",
+     235
+    ],
+    [
+     "5e7fbfec37",
+     "JavaScript",
+     748
+    ],
+    [
+     "75244fb194",
+     "JavaScript",
+     5317
+    ],
+    [
+     "8292f64d2d",
+     "JavaScript",
+     1570
+    ],
+    [
+     "8d506442ed",
+     "JavaScript",
+     3625
+    ],
+    [
+     "8de05686cc",
+     "JavaScript",
+     3568
+    ],
+    [
+     "a6122e263d",
+     "JavaScript",
+     4964
+    ],
+    [
+     "af9ee2cf7f",
+     "JavaScript",
+     2711
+    ],
+    [
+     "c0e9e59a46",
+     "JavaScript",
+     1089
+    ],
+    [
+     "c5d38a62d1",
+     "CSS",
+     5275
+    ],
+    [
+     "d1eb1e252f",
+     "JavaScript",
+     4496
+    ],
+    [
+     "f116d043d2",
+     "JavaScript",
+     4281
+    ],
+    [
+     "f6013a00b3",
+     "HTML",
+     864
+    ]
+   ],
+   "commits": [
+    {
+     "sha": "f24e56b8f13ef4a0b791b75a152611f9225c8de9",
+     "date": "2026-05-04T22:04:45Z",
+     "added": 1958,
+     "changed": 1958
+    },
+    {
+     "sha": "d478c961334385391947b584e1feb35a39b5f983",
+     "date": "2026-05-04T22:06:09Z",
+     "added": 0,
+     "changed": 0
+    },
+    {
+     "sha": "0288ec759e6e794df86d4f9abf158f2c76dec3a5",
+     "date": "2026-05-04T22:10:18Z",
+     "added": 0,
+     "changed": 0
+    },
+    {
+     "sha": "b56e774760615a016bccb220a8f44602678a6262",
+     "date": "2026-05-05T11:36:40Z",
+     "added": 29,
+     "changed": 46
+    },
+    {
+     "sha": "ad8f9f19e3aa390164298a3de07091913bb2d6fc",
+     "date": "2026-05-05T12:21:58Z",
+     "added": 41,
+     "changed": 70
+    },
+    {
+     "sha": "d7ce13f5f53a99f99da6fc429f93001dc9bcb727",
+     "date": "2026-05-05T15:31:40Z",
+     "added": 56,
+     "changed": 65
+    },
+    {
+     "sha": "27800bf16516d24f62dae6fa4352e08ba8a13f55",
+     "date": "2026-05-05T20:24:53Z",
+     "added": 12,
+     "changed": 38
+    },
+    {
+     "sha": "f6f66de4a2af50b716e5b5e8ea9040c39070728b",
+     "date": "2026-05-26T14:34:35Z",
+     "added": 51,
+     "changed": 82
+    },
+    {
+     "sha": "f0b1a7d957ce52d18cd8b692f45eaf6f36d6a945",
+     "date": "2026-06-30T21:04:34Z",
+     "added": 0,
+     "changed": 0
+    }
+   ],
+   "total_commits": 9
+  },
+  {
+   "repo": "mo7ammednabil/blood-api",
+   "url": "https://github.com/mo7ammednabil/blood-api",
+   "name": "Blood Api",
+   "description": "",
+   "own": true,
+   "android": false,
+   "tech": [
+    "Express"
+   ],
+   "languages": {
+    "JavaScript": 4159
+   },
+   "files": [
+    [
+     "a77b15c0d6",
+     "JavaScript",
+     4159
+    ]
+   ],
+   "commits": [
+    {
+     "sha": "1409cee4cd633d42a2907640d0ac31e616437b00",
+     "date": "2026-06-18T18:04:19Z",
+     "added": 162,
+     "changed": 162
+    },
+    {
+     "sha": "a0122b4a8f070d29422822dc864fe73ea5be3cab",
+     "date": "2026-06-23T08:23:54Z",
+     "added": 103,
+     "changed": 210
+    }
+   ],
+   "total_commits": 2
+  },
+  {
+   "repo": "mo7ammednabil/Gpa",
+   "url": "https://github.com/mo7ammednabil/Gpa",
+   "name": "Gpa",
+   "description": "Simple web Application using HTML, CSS, JS to calculate the GPA",
+   "own": true,
+   "android": false,
+   "tech": [],
+   "languages": {
+    "HTML": 24611
+   },
+   "files": [
+    [
+     "f6013a00b3",
+     "HTML",
+     24611
+    ]
+   ],
+   "commits": [
+    {
+     "sha": "452352cd5d9c6425a2f9bd9b0f3a18d9db84cd22",
+     "date": "2026-06-21T17:20:09Z",
+     "added": 224,
+     "changed": 224
+    },
+    {
+     "sha": "0db3a1c6a64d076a296f1ab7a8423eb28f5adde3",
+     "date": "2026-06-21T17:23:51Z",
+     "added": 231,
+     "changed": 235
+    },
+    {
+     "sha": "7fef019513390fb3f25475eee08c7254da77536f",
+     "date": "2026-06-21T18:24:06Z",
+     "added": 785,
+     "changed": 1233
+    },
+    {
+     "sha": "441366c4e0869541ccde2ca3938b453e09b05d6c",
+     "date": "2026-06-21T18:28:51Z",
+     "added": 1,
+     "changed": 2
+    }
+   ],
+   "total_commits": 4
+  },
+  {
+   "repo": "mo7ammednabil/ClothesShop",
+   "url": "https://github.com/mo7ammednabil/ClothesShop",
+   "name": "ClothesApp",
+   "description": "",
+   "own": true,
+   "android": true,
+   "tech": [
+    "Jetpack Compose",
+    "MVVM",
+    "Navigation"
+   ],
+   "languages": {
+    "Kotlin": 66126
+   },
+   "files": [
+    [
+     "003038fd70",
+     "Kotlin",
+     10291
+    ],
+    [
+     "1d22a98109",
+     "Kotlin",
+     951
+    ],
+    [
+     "3b33b875e6",
+     "Kotlin",
+     9130
+    ],
+    [
+     "41c36e3e6f",
+     "Kotlin",
+     4153
+    ],
+    [
+     "67a4da387d",
+     "Kotlin",
+     3459
+    ],
+    [
+     "71f8e4ae55",
+     "Kotlin",
+     943
+    ],
+    [
+     "749edfcc96",
+     "Kotlin",
+     622
+    ],
+    [
+     "7a47f756b1",
+     "Kotlin",
+     2506
+    ],
+    [
+     "7fd5cd0ffc",
+     "Kotlin",
+     2684
+    ],
+    [
+     "a3b8d280cb",
+     "Kotlin",
+     2716
+    ],
+    [
+     "be5828189e",
+     "Kotlin",
+     2581
+    ],
+    [
+     "bf41312659",
+     "Kotlin",
+     356
+    ],
+    [
+     "bf6bb53c31",
+     "Kotlin",
+     671
+    ],
+    [
+     "d054b75371",
+     "Kotlin",
+     5133
+    ],
+    [
+     "d093687b72",
+     "Kotlin",
+     113
+    ],
+    [
+     "d2a4383452",
+     "Kotlin",
+     2327
+    ],
+    [
+     "dbcff70658",
+     "Kotlin",
+     218
+    ],
+    [
+     "dec93a9f9a",
+     "Kotlin",
+     4067
+    ],
+    [
+     "e7fcb12b7b",
+     "Kotlin",
+     6290
+    ],
+    [
+     "ef0ccad57d",
+     "Kotlin",
+     389
+    ],
+    [
+     "f4ff86321e",
+     "Kotlin",
+     1916
+    ],
+    [
+     "fb1ee36620",
+     "Kotlin",
+     5904
+    ],
+    [
+     "fb2b237934",
+     "Kotlin",
+     346
+    ],
+    [
+     "fb61480366",
+     "Kotlin",
+     1527
+    ]
+   ],
+   "commits": [
+    {
+     "sha": "70c3d9ebf2fc678bb623baf665b64b6ca18b30d4",
+     "date": "2026-06-10T18:44:51Z",
+     "added": 1883,
+     "changed": 1883
+    }
+   ],
+   "total_commits": 1
+  },
+  {
+   "repo": "mo7ammednabil/Plants-App",
+   "url": "https://github.com/mo7ammednabil/Plants-App",
+   "name": "Plants",
+   "description": "",
+   "own": true,
+   "android": true,
+   "tech": [
+    "Jetpack Compose",
+    "Navigation"
+   ],
+   "languages": {
+    "Kotlin": 28796
+   },
+   "files": [
+    [
+     "121f6f05ff",
+     "Kotlin",
+     881
+    ],
+    [
+     "340ebab910",
+     "Kotlin",
+     2348
+    ],
+    [
+     "3ea4447e45",
+     "Kotlin",
+     342
+    ],
+    [
+     "428c80ba37",
+     "Kotlin",
+     1756
+    ],
+    [
+     "6b1de4464e",
+     "Kotlin",
+     2494
+    ],
+    [
+     "749edfcc96",
+     "Kotlin",
+     618
+    ],
+    [
+     "90e44e568a",
+     "Kotlin",
+     1322
+    ],
+    [
+     "a96915fcef",
+     "Kotlin",
+     1132
+    ],
+    [
+     "b83bd7cd92",
+     "Kotlin",
+     3735
+    ],
+    [
+     "ce08ccd47f",
+     "Kotlin",
+     663
+    ],
+    [
+     "d29bd409f5",
+     "Kotlin",
+     342
+    ],
+    [
+     "d2a4383452",
+     "Kotlin",
+     2410
+    ],
+    [
+     "dbcff70658",
+     "Kotlin",
+     218
+    ],
+    [
+     "dcd94ae077",
+     "Kotlin",
+     2640
+    ],
+    [
+     "ea2de4882c",
+     "Kotlin",
+     8520
+    ],
+    [
+     "f88858cf9e",
+     "Kotlin",
+     2082
+    ],
+    [
+     "fae1d51121",
+     "Kotlin",
+     539
+    ]
+   ],
+   "commits": [
+    {
+     "sha": "704b2e05b84081bb65eff2b8827c0bb5f122d7b9",
+     "date": "2026-05-21T19:32:39Z",
+     "added": 932,
+     "changed": 932
+    }
+   ],
+   "total_commits": 1
+  },
+  {
+   "repo": "mo7ammednabil/React-Native-Project",
+   "url": "https://github.com/mo7ammednabil/React-Native-Project",
+   "name": "React Native Project",
+   "description": "",
+   "own": true,
+   "android": false,
+   "tech": [
+    "React"
+   ],
+   "languages": {
+    "JavaScript": 12397
+   },
+   "files": [
+    [
+     "1efff5556f",
+     "JavaScript",
+     1088
+    ],
+    [
+     "5aa03d4ce3",
+     "JavaScript",
+     675
+    ],
+    [
+     "76c1fa71b0",
+     "JavaScript",
+     2004
+    ],
+    [
+     "965a9f94a2",
+     "JavaScript",
+     1393
+    ],
+    [
+     "a4a49f7b4c",
+     "JavaScript",
+     432
+    ],
+    [
+     "a75c18cb8e",
+     "JavaScript",
+     645
+    ],
+    [
+     "a77b15c0d6",
+     "JavaScript",
+     307
+    ],
+    [
+     "ae1ce6eff1",
+     "JavaScript",
+     898
+    ],
+    [
+     "bf7810bad5",
+     "JavaScript",
+     191
+    ],
+    [
+     "d7dae2e2bd",
+     "JavaScript",
+     1906
+    ],
+    [
+     "d8afe25c18",
+     "JavaScript",
+     1752
+    ],
+    [
+     "e51121d3f8",
+     "JavaScript",
+     645
+    ],
+    [
+     "fbbdd259a6",
+     "JavaScript",
+     461
+    ]
+   ],
+   "commits": [
+    {
+     "sha": "04bd902fcb7076aed5450afd5afdbbef30381b4a",
+     "date": "2026-05-21T08:54:46Z",
+     "added": 28,
+     "changed": 28
+    },
+    {
+     "sha": "c27aa84de76d797e24d2b1acddac74069af40841",
+     "date": "2026-05-21T09:31:08Z",
+     "added": 637,
+     "changed": 653
+    }
+   ],
+   "total_commits": 2
+  },
+  {
+   "repo": "mo7ammednabil/Operating-System",
+   "url": "https://github.com/mo7ammednabil/Operating-System",
+   "name": "Operating System",
+   "description": "",
+   "own": true,
+   "android": false,
+   "tech": [],
+   "languages": {
+    "HTML": 7932,
+    "Python": 4062
+   },
+   "files": [
+    [
+     "06e8f9129a",
+     "Python",
+     376
+    ],
+    [
+     "29f1fff78a",
+     "Python",
+     852
+    ],
+    [
+     "3b32fdae42",
+     "Python",
+     685
+    ],
+    [
+     "412b3e2b40",
+     "Python",
+     864
+    ],
+    [
+     "95ba837860",
+     "Python",
+     381
+    ],
+    [
+     "b2f6afa0a4",
+     "Python",
+     904
+    ],
+    [
+     "f6013a00b3",
+     "HTML",
+     7932
+    ]
+   ],
+   "commits": [
+    {
+     "sha": "8c3f79136b07878bd0556ad065e8f610d23ddaa4",
+     "date": "2026-05-08T09:52:07Z",
+     "added": 167,
+     "changed": 167
+    },
+    {
+     "sha": "53a99f5e1c9253ec5a1c2dbd9af4dcb01b442f47",
+     "date": "2026-05-10T16:37:12Z",
+     "added": 1,
+     "changed": 2
+    },
+    {
+     "sha": "0004b762d1b54a82855b4db1a045cf02bb36931c",
+     "date": "2026-05-10T21:23:34Z",
+     "added": 0,
+     "changed": 0
+    },
+    {
+     "sha": "0432875169f27d1ce6fcbcc3c4c3f51379c5ff9a",
+     "date": "2026-05-14T17:52:25Z",
+     "added": 0,
+     "changed": 0
+    },
+    {
+     "sha": "620f3274524a6c01a65e6f59f70401ab04423a3c",
+     "date": "2026-05-14T17:54:10Z",
+     "added": 217,
+     "changed": 217
+    }
+   ],
+   "total_commits": 5
+  },
+  {
+   "repo": "mo7ammednabil/multiMedai",
+   "url": "https://github.com/mo7ammednabil/multiMedai",
+   "name": "multiMedai",
+   "description": "",
+   "own": true,
+   "android": false,
+   "tech": [],
+   "languages": {
+    "Jupyter Notebook": 142428,
+    "Python": 7235
+   },
+   "files": [
+    [
+     "29f1fff78a",
+     "Python",
+     996
+    ],
+    [
+     "3b32fdae42",
+     "Python",
+     1611
+    ],
+    [
+     "412b3e2b40",
+     "Python",
+     622
+    ],
+    [
+     "5689f4f565",
+     "Python",
+     572
+    ],
+    [
+     "95ba837860",
+     "Python",
+     983
+    ],
+    [
+     "ae82c5d57c",
+     "Python",
+     742
+    ],
+    [
+     "b2f6afa0a4",
+     "Python",
+     1709
+    ]
+   ],
+   "commits": [
+    {
+     "sha": "fda4ea5c1836cc6b3e76aa02e19e120b6d661cea",
+     "date": "2026-05-10T17:43:28Z",
+     "added": 376,
+     "changed": 376
+    }
+   ],
+   "total_commits": 1
+  },
+  {
+   "repo": "mo7ammednabil/DSA-Abdo",
+   "url": "https://github.com/mo7ammednabil/DSA-Abdo",
+   "name": "Dsa Abdo",
+   "description": "",
+   "own": true,
+   "android": false,
+   "tech": [],
+   "languages": {
+    "Java": 13721
+   },
+   "files": [
+    [
+     "1f609fe7c7",
+     "Java",
+     4454
+    ],
+    [
+     "2a000b04d0",
+     "Java",
+     2116
+    ],
+    [
+     "781d4bd5aa",
+     "Java",
+     1692
+    ],
+    [
+     "7d96bb6abe",
+     "Java",
+     1460
+    ],
+    [
+     "97931385dc",
+     "Java",
+     2368
+    ],
+    [
+     "d7f1ed1077",
+     "Java",
+     123
+    ],
+    [
+     "f0ec61cc66",
+     "Java",
+     1508
+    ]
+   ],
+   "commits": [
+    {
+     "sha": "77f5a9b6fb9172f71c1e9e5c81468c2d203ae89f",
+     "date": "2026-05-08T17:45:38Z",
+     "added": 537,
+     "changed": 537
+    }
+   ],
+   "total_commits": 1
+  },
+  {
+   "repo": "mo7ammednabil/AI-Project",
+   "url": "https://github.com/mo7ammednabil/AI-Project",
+   "name": "Ai Project",
+   "description": "",
+   "own": true,
+   "android": false,
+   "tech": [],
+   "languages": {
+    "Python": 13364
+   },
+   "files": [
+    [
+     "9ad8aa50c1",
+     "Python",
+     13364
+    ]
+   ],
+   "commits": [
+    {
+     "sha": "1aeaf9885942bd3ef79a4767d221020dc0a0733c",
+     "date": "2026-05-08T17:37:38Z",
+     "added": 302,
+     "changed": 302
+    }
+   ],
+   "total_commits": 1
+  },
+  {
+   "repo": "mo7ammednabil/Country-App",
+   "url": "https://github.com/mo7ammednabil/Country-App",
+   "name": "Conr",
+   "description": "",
+   "own": true,
+   "android": true,
+   "tech": [
+    "Jetpack Compose"
+   ],
+   "languages": {
+    "Kotlin": 9055
+   },
+   "files": [
+    [
+     "11fe15030a",
+     "Kotlin",
+     495
+    ],
+    [
+     "370839a3f2",
+     "Kotlin",
+     1565
+    ],
+    [
+     "7468c8e061",
+     "Kotlin",
+     985
+    ],
+    [
+     "749edfcc96",
+     "Kotlin",
+     529
+    ],
+    [
+     "7ab13f0938",
+     "Kotlin",
+     4488
+    ],
+    [
+     "7e5d4c0c48",
+     "Kotlin",
+     340
+    ],
+    [
+     "be8e13cac0",
+     "Kotlin",
+     243
+    ],
+    [
+     "c0bea566c3",
+     "Kotlin",
+     280
+    ],
+    [
+     "d2a4383452",
+     "Kotlin",
+     1698
+    ],
+    [
+     "dbcff70658",
+     "Kotlin",
+     218
+    ],
+    [
+     "e470279e5a",
+     "Kotlin",
+     659
+    ]
+   ],
+   "commits": [
+    {
+     "sha": "8f025b48bd507e986cd9be79a05315473037476b",
+     "date": "2026-05-08T08:54:53Z",
+     "added": 376,
+     "changed": 376
+    }
+   ],
+   "total_commits": 1
+  },
+  {
+   "repo": "mo7ammednabil/portfolioOld",
+   "url": "https://github.com/mo7ammednabil/portfolioOld",
+   "name": "portfolioOld",
+   "description": "",
+   "own": true,
+   "android": false,
+   "tech": [
+    "React",
+    "Vite",
+    "Tailwind CSS",
+    "Framer Motion"
+   ],
+   "languages": {
+    "JavaScript": 40755,
+    "CSS": 4386,
+    "HTML": 861
+   },
+   "files": [
+    [
+     "078f878bc2",
+     "JavaScript",
+     4186
+    ],
+    [
+     "07f09e5142",
+     "JavaScript",
+     4093
+    ],
+    [
+     "0918cbb76f",
+     "JavaScript",
+     805
+    ],
+    [
+     "23e488f275",
+     "JavaScript",
+     133
+    ],
+    [
+     "30472dd7d0",
+     "JavaScript",
+     6459
+    ],
+    [
+     "36c2a7438c",
+     "JavaScript",
+     702
+    ],
+    [
+     "3f70684581",
+     "JavaScript",
+     80
+    ],
+    [
+     "4e34c29b69",
+     "JavaScript",
+     2556
+    ],
+    [
+     "4f63dc052a",
+     "JavaScript",
+     1932
+    ],
+    [
+     "57089a887b",
+     "JavaScript",
+     235
+    ],
+    [
+     "5e7fbfec37",
+     "JavaScript",
+     748
+    ],
+    [
+     "75244fb194",
+     "JavaScript",
+     3698
+    ],
+    [
+     "77a42fa18b",
+     "JavaScript",
+     1594
+    ],
+    [
+     "8292f64d2d",
+     "JavaScript",
+     1667
+    ],
+    [
+     "8d506442ed",
+     "JavaScript",
+     3331
+    ],
+    [
+     "af9ee2cf7f",
+     "JavaScript",
+     3527
+    ],
+    [
+     "c0e9e59a46",
+     "JavaScript",
+     875
+    ],
+    [
+     "c5d38a62d1",
+     "CSS",
+     4386
+    ],
+    [
+     "d1eb1e252f",
+     "JavaScript",
+     4134
+    ],
+    [
+     "f6013a00b3",
+     "HTML",
+     861
+    ]
+   ],
+   "commits": [
+    {
+     "sha": "ddafce4468a61fbd8d6c0ef1e57c87524733e884",
+     "date": "2026-05-03T11:48:17Z",
+     "added": 1455,
+     "changed": 1455
+    },
+    {
+     "sha": "02bd5c30be696b48a6880b30c2077dc5b7539a75",
+     "date": "2026-05-03T13:10:04Z",
+     "added": 1,
+     "changed": 2
+    },
+    {
+     "sha": "c4288fa01db4bfabff957a0adf0504e192d488a7",
+     "date": "2026-05-03T13:15:31Z",
+     "added": 1,
+     "changed": 16
+    },
+    {
+     "sha": "354b050c96ea73805171aae3d681642b106d609c",
+     "date": "2026-05-03T13:19:43Z",
+     "added": 1,
+     "changed": 2
+    },
+    {
+     "sha": "243a5252714b8c1ebb937b9e4eac2a281eaba636",
+     "date": "2026-05-03T15:42:11Z",
+     "added": 102,
+     "changed": 123
+    }
+   ],
+   "total_commits": 5
+  },
+  {
+   "repo": "mo7ammednabil/notification-app",
+   "url": "https://github.com/mo7ammednabil/notification-app",
+   "name": "NotificationApp",
+   "description": "",
+   "own": true,
+   "android": true,
+   "tech": [
+    "Jetpack Compose"
+   ],
+   "languages": {
+    "Kotlin": 10573
+   },
+   "files": [
+    [
+     "4e36a12455",
+     "Kotlin",
+     351
+    ],
+    [
+     "59c47c0ba0",
+     "Kotlin",
+     5886
+    ],
+    [
+     "6a54dc028c",
+     "Kotlin",
+     996
+    ],
+    [
+     "6ee168c548",
+     "Kotlin",
+     658
+    ],
+    [
+     "749edfcc96",
+     "Kotlin",
+     540
+    ],
+    [
+     "9cb5351ad6",
+     "Kotlin",
+     681
+    ],
+    [
+     "ac9495814e",
+     "Kotlin",
+     291
+    ],
+    [
+     "c0c436421d",
+     "Kotlin",
+     1710
+    ],
+    [
+     "d2a4383452",
+     "Kotlin",
+     1720
+    ],
+    [
+     "dbcff70658",
+     "Kotlin",
+     218
+    ]
+   ],
+   "commits": [
+    {
+     "sha": "6dbd20c34d7beb5cabae4021577aea105dbede22",
+     "date": "2026-04-30T07:17:42Z",
+     "added": 406,
+     "changed": 406
+    }
+   ],
+   "total_commits": 1
+  },
+  {
+   "repo": "mo7ammednabil/banque-misr-screen",
+   "url": "https://github.com/mo7ammednabil/banque-misr-screen",
+   "name": "Bank Masr",
+   "description": "",
+   "own": true,
+   "android": true,
+   "tech": [
+    "Jetpack Compose"
+   ],
+   "languages": {
+    "Kotlin": 18017
+   },
+   "files": [
+    [
+     "405ba2916b",
+     "Kotlin",
+     344
+    ],
+    [
+     "4229017b4c",
+     "Kotlin",
+     989
+    ],
+    [
+     "5a07e15f88",
+     "Kotlin",
+     1306
+    ],
+    [
+     "5f2f3711ef",
+     "Kotlin",
+     1038
+    ],
+    [
+     "695f3c69ec",
+     "Kotlin",
+     1696
+    ],
+    [
+     "749edfcc96",
+     "Kotlin",
+     532
+    ],
+    [
+     "8c6230b9c0",
+     "Kotlin",
+     4785
+    ],
+    [
+     "99ccf49568",
+     "Kotlin",
+     2727
+    ],
+    [
+     "9f2af5ccd8",
+     "Kotlin",
+     1705
+    ],
+    [
+     "a1c9f99241",
+     "Kotlin",
+     284
+    ],
+    [
+     "ca3a6515ac",
+     "Kotlin",
+     667
+    ],
+    [
+     "d2a4383452",
+     "Kotlin",
+     1968
+    ],
+    [
+     "dbcff70658",
+     "Kotlin",
+     218
+    ],
+    [
+     "ed0bfc8d2e",
+     "Kotlin",
+     456
+    ],
+    [
+     "f9fd28bcfd",
+     "Kotlin",
+     2020
+    ]
+   ],
+   "commits": [
+    {
+     "sha": "0ba17566cc63d71a831fd74ada44270a55f230c6",
+     "date": "2026-04-18T19:27:22Z",
+     "added": 674,
+     "changed": 674
+    },
+    {
+     "sha": "7d8694154f210ee95fe20737dcbd3a80b61d5c38",
+     "date": "2026-04-18T19:50:12Z",
+     "added": 1,
+     "changed": 2
+    }
+   ],
+   "total_commits": 2
+  },
+  {
+   "repo": "Yusef3bdulkarim/Final-Project-NewsApp-Kotlin-XML",
+   "url": "https://github.com/Yusef3bdulkarim/Final-Project-NewsApp-Kotlin-XML",
+   "name": "NewsApp",
+   "description": "",
+   "own": false,
+   "android": true,
+   "tech": [
+    "XML layouts",
+    "MVVM",
+    "Navigation",
+    "Retrofit",
+    "OkHttp",
+    "Room",
+    "Firebase Auth",
+    "Glide"
+   ],
+   "languages": {
+    "Kotlin": 57525
+   },
+   "files": [
+    [
+     "087426717f",
+     "Kotlin",
+     2533
+    ],
+    [
+     "0a28f1e072",
+     "Kotlin",
+     677
+    ],
+    [
+     "1046f153c3",
+     "Kotlin",
+     348
+    ],
+    [
+     "11dadb7770",
+     "Kotlin",
+     466
+    ],
+    [
+     "12da0fc9bb",
+     "Kotlin",
+     948
+    ],
+    [
+     "160634acd7",
+     "Kotlin",
+     159
+    ],
+    [
+     "295eabf9f8",
+     "Kotlin",
+     153
+    ],
+    [
+     "3d30fda5ac",
+     "Kotlin",
+     8954
+    ],
+    [
+     "3f305d9e6e",
+     "Kotlin",
+     471
+    ],
+    [
+     "446c6e4bf2",
+     "Kotlin",
+     869
+    ],
+    [
+     "4b341c13eb",
+     "Kotlin",
+     978
+    ],
+    [
+     "4cb77ca57c",
+     "Kotlin",
+     1366
+    ],
+    [
+     "516c16a19d",
+     "Kotlin",
+     3338
+    ],
+    [
+     "51bc675f5d",
+     "Kotlin",
+     1006
+    ],
+    [
+     "523ac66fed",
+     "Kotlin",
+     1421
+    ],
+    [
+     "60d9196b2e",
+     "Kotlin",
+     3485
+    ],
+    [
+     "619a7a4ddf",
+     "Kotlin",
+     2994
+    ],
+    [
+     "749edfcc96",
+     "Kotlin",
+     538
+    ],
+    [
+     "8a0768af39",
+     "Kotlin",
+     939
+    ],
+    [
+     "8ce0924b93",
+     "Kotlin",
+     444
+    ],
+    [
+     "8d1d7fae91",
+     "Kotlin",
+     550
+    ],
+    [
+     "9144f00f85",
+     "Kotlin",
+     10373
+    ],
+    [
+     "934a28da7b",
+     "Kotlin",
+     6329
+    ],
+    [
+     "99c647dee4",
+     "Kotlin",
+     248
+    ],
+    [
+     "9d2e12b0b4",
+     "Kotlin",
+     158
+    ],
+    [
+     "b4242b4ac4",
+     "Kotlin",
+     3836
+    ],
+    [
+     "bb316839b8",
+     "Kotlin",
+     3815
+    ],
+    [
+     "d2a4383452",
+     "Kotlin",
+     2136
+    ],
+    [
+     "dbcff70658",
+     "Kotlin",
+     503
+    ],
+    [
+     "e110aede2d",
+     "Kotlin",
+     349
+    ],
+    [
+     "eac25bea95",
+     "Kotlin",
+     318
+    ]
+   ],
+   "commits": [
+    {
+     "sha": "76a55fbb27505fd10baf5a51f59308acd48bd076",
+     "date": "2026-04-06T18:26:08Z",
+     "added": 1128,
+     "changed": 1128
+    },
+    {
+     "sha": "d00dbb196daf5387efc75843e64ce80f6ba39f09",
+     "date": "2026-04-08T14:52:57Z",
+     "added": 2,
+     "changed": 4
+    },
+    {
+     "sha": "eff380554a6aad4ee7692d32c5ad46ffe302bde7",
+     "date": "2026-04-08T16:34:31Z",
+     "added": 2,
+     "changed": 4
+    },
+    {
+     "sha": "40d7c75854f963fe22d966395ea1335dc1c428e9",
+     "date": "2026-04-13T10:07:29Z",
+     "added": 1,
+     "changed": 2
+    },
+    {
+     "sha": "a16398a420a2a59d64f7a4515addd76130f79af2",
+     "date": "2026-04-14T18:29:24Z",
+     "added": 14,
+     "changed": 33
+    },
+    {
+     "sha": "f97a63cf3ab3be611392ea92b8ea275c1d497532",
+     "date": "2026-04-15T13:30:00Z",
+     "added": 0,
+     "changed": 0
+    }
+   ],
+   "total_commits": 12
+  },
+  {
+   "repo": "mo7ammednabil/projectXML",
+   "url": "https://github.com/mo7ammednabil/projectXML",
+   "name": "myapplication",
+   "description": "",
+   "own": true,
+   "android": true,
+   "tech": [
+    "XML layouts",
+    "MVVM",
+    "Navigation",
+    "Retrofit",
+    "OkHttp",
+    "Room",
+    "Glide"
+   ],
+   "languages": {
+    "Kotlin": 34995
+   },
+   "files": [
+    [
+     "087426717f",
+     "Kotlin",
+     2965
+    ],
+    [
+     "0a28f1e072",
+     "Kotlin",
+     677
+    ],
+    [
+     "1046f153c3",
+     "Kotlin",
+     348
+    ],
+    [
+     "11dadb7770",
+     "Kotlin",
+     466
+    ],
+    [
+     "160634acd7",
+     "Kotlin",
+     113
+    ],
+    [
+     "3d30fda5ac",
+     "Kotlin",
+     5122
+    ],
+    [
+     "3f305d9e6e",
+     "Kotlin",
+     473
+    ],
+    [
+     "446c6e4bf2",
+     "Kotlin",
+     869
+    ],
+    [
+     "4b341c13eb",
+     "Kotlin",
+     710
+    ],
+    [
+     "4cb77ca57c",
+     "Kotlin",
+     1366
+    ],
+    [
+     "516c16a19d",
+     "Kotlin",
+     3334
+    ],
+    [
+     "51bc675f5d",
+     "Kotlin",
+     993
+    ],
+    [
+     "749edfcc96",
+     "Kotlin",
+     538
+    ],
+    [
+     "8a0768af39",
+     "Kotlin",
+     778
+    ],
+    [
+     "8ce0924b93",
+     "Kotlin",
+     444
+    ],
+    [
+     "8d1d7fae91",
+     "Kotlin",
+     577
+    ],
+    [
+     "9144f00f85",
+     "Kotlin",
+     6222
+    ],
+    [
+     "934a28da7b",
+     "Kotlin",
+     6328
+    ],
+    [
+     "99c647dee4",
+     "Kotlin",
+     248
+    ],
+    [
+     "9d2e12b0b4",
+     "Kotlin",
+     158
+    ],
+    [
+     "b4242b4ac4",
+     "Kotlin",
+     2137
+    ],
+    [
+     "d2a4383452",
+     "Kotlin",
+     1930
+    ],
+    [
+     "dbcff70658",
+     "Kotlin",
+     440
+    ],
+    [
+     "e110aede2d",
+     "Kotlin",
+     349
+    ],
+    [
+     "eac25bea95",
+     "Kotlin",
+     318
+    ]
+   ],
+   "commits": [
+    {
+     "sha": "76a55fbb27505fd10baf5a51f59308acd48bd076",
+     "date": "2026-04-06T18:26:08Z",
+     "added": 1128,
+     "changed": 1128
+    }
+   ],
+   "total_commits": 1
+  },
+  {
+   "repo": "mo7ammednabil/News-App",
+   "url": "https://github.com/mo7ammednabil/News-App",
+   "name": "Whats Now",
+   "description": "",
+   "own": true,
+   "android": true,
+   "tech": [
+    "XML layouts",
+    "Retrofit",
+    "Glide"
+   ],
+   "languages": {
+    "Kotlin": 5929
+   },
+   "files": [
+    [
+     "31ef97c8fe",
+     "Kotlin",
+     241
+    ],
+    [
+     "749edfcc96",
+     "Kotlin",
+     533
+    ],
+    [
+     "806dbd7aa3",
+     "Kotlin",
+     667
+    ],
+    [
+     "87c4d0ba94",
+     "Kotlin",
+     2474
+    ],
+    [
+     "9e7ae93f50",
+     "Kotlin",
+     1956
+    ],
+    [
+     "b0ff8c3f18",
+     "Kotlin",
+     247
+    ],
+    [
+     "b22fca7585",
+     "Kotlin",
+     344
+    ],
+    [
+     "d2a4383452",
+     "Kotlin",
+     1482
+    ],
+    [
+     "dbcff70658",
+     "Kotlin",
+     167
+    ]
+   ],
+   "commits": [
+    {
+     "sha": "38d74bddbd8f1cafc924de7676b404e4bdf1f0c2",
+     "date": "2026-03-27T18:57:20Z",
+     "added": 274,
+     "changed": 274
+    }
+   ],
+   "total_commits": 1
+  },
+  {
+   "repo": "mo7ammednabil/-Emergency-App",
+   "url": "https://github.com/mo7ammednabil/-Emergency-App",
+   "name": "emergencyApp",
+   "description": "",
+   "own": true,
+   "android": true,
+   "tech": [
+    "XML layouts"
+   ],
+   "languages": {
+    "Kotlin": 4976
+   },
+   "files": [
+    [
+     "4df49189a2",
+     "Kotlin",
+     675
+    ],
+    [
+     "5c6c631e91",
+     "Kotlin",
+     681
+    ],
+    [
+     "66c4ec1caf",
+     "Kotlin",
+     158
+    ],
+    [
+     "749edfcc96",
+     "Kotlin",
+     536
+    ],
+    [
+     "80f5bd344c",
+     "Kotlin",
+     348
+    ],
+    [
+     "a86ead5b2e",
+     "Kotlin",
+     1445
+    ],
+    [
+     "b8988e608d",
+     "Kotlin",
+     1669
+    ],
+    [
+     "d2a4383452",
+     "Kotlin",
+     1166
+    ],
+    [
+     "dbcff70658",
+     "Kotlin",
+     167
+    ]
+   ],
+   "commits": [
+    {
+     "sha": "e5e33197446cdec29127261b9c8ab604db3c4ee9",
+     "date": "2026-03-03T15:12:56Z",
+     "added": 230,
+     "changed": 230
+    }
+   ],
+   "total_commits": 1
+  },
+  {
+   "repo": "mo7ammednabil/Tip-Time-App",
+   "url": "https://github.com/mo7ammednabil/Tip-Time-App",
+   "name": "TipTimeTask",
+   "description": "",
+   "own": true,
+   "android": true,
+   "tech": [
+    "XML layouts"
+   ],
+   "languages": {
+    "Kotlin": 3610
+   },
+   "files": [
+    [
+     "0ec25ca70e",
+     "Kotlin",
+     2590
+    ],
+    [
+     "1403e64c03",
+     "Kotlin",
+     673
+    ],
+    [
+     "6503e32a2d",
+     "Kotlin",
+     347
+    ],
+    [
+     "749edfcc96",
+     "Kotlin",
+     535
+    ],
+    [
+     "d2a4383452",
+     "Kotlin",
+     1217
+    ],
+    [
+     "dbcff70658",
+     "Kotlin",
+     167
+    ]
+   ],
+   "commits": [
+    {
+     "sha": "bb77f39d96a5d50cba3e4e7f1b67a04ae28711b3",
+     "date": "2026-02-23T14:57:18Z",
+     "added": 185,
+     "changed": 185
+    },
+    {
+     "sha": "15d3d5c62d6c57dbc98eca3f90fafaba107fac4c",
+     "date": "2026-02-23T15:00:18Z",
+     "added": 0,
+     "changed": 0
+    }
+   ],
+   "total_commits": 2
+  },
+  {
+   "repo": "mo7ammednabil/Dice",
+   "url": "https://github.com/mo7ammednabil/Dice",
+   "name": "TaskDie",
+   "description": "",
+   "own": true,
+   "android": true,
+   "tech": [
+    "XML layouts"
+   ],
+   "languages": {
+    "Kotlin": 2763
+   },
+   "files": [
+    [
+     "01cca134fd",
+     "Kotlin",
+     343
+    ],
+    [
+     "13c95fe7e4",
+     "Kotlin",
+     665
+    ],
+    [
+     "749edfcc96",
+     "Kotlin",
+     531
+    ],
+    [
+     "b13bac21ee",
+     "Kotlin",
+     1755
+    ],
+    [
+     "d2a4383452",
+     "Kotlin",
+     1156
+    ],
+    [
+     "dbcff70658",
+     "Kotlin",
+     167
+    ]
+   ],
+   "commits": [
+    {
+     "sha": "8d024c104c295ec86e97cf6c11a08b6cc71cec33",
+     "date": "2026-02-17T15:53:57Z",
+     "added": 161,
+     "changed": 161
+    }
+   ],
+   "total_commits": 1
+  },
+  {
+   "repo": "mo7ammednabil/Task1",
+   "url": "https://github.com/mo7ammednabil/Task1",
+   "name": "FirstApp",
+   "description": "",
+   "own": true,
+   "android": true,
+   "tech": [
+    "XML layouts"
+   ],
+   "languages": {
+    "Kotlin": 1749
+   },
+   "files": [
+    [
+     "0286768ab5",
+     "Kotlin",
+     341
+    ],
+    [
+     "249f018c94",
+     "Kotlin",
+     747
+    ],
+    [
+     "4e48b8912f",
+     "Kotlin",
+     661
+    ],
+    [
+     "749edfcc96",
+     "Kotlin",
+     529
+    ],
+    [
+     "d2a4383452",
+     "Kotlin",
+     1152
+    ],
+    [
+     "dbcff70658",
+     "Kotlin",
+     167
+    ]
+   ],
+   "commits": [
+    {
+     "sha": "22f8784f3bd71590034a4f7114ff3cdf25b4615f",
+     "date": "2026-02-14T19:36:19Z",
+     "added": 133,
+     "changed": 133
+    }
+   ],
+   "total_commits": 1
+  },
+  {
+   "repo": "mo7ammednabil/MohamedStore",
+   "url": "https://github.com/mo7ammednabil/MohamedStore",
+   "name": "MohamedStore",
+   "description": "",
+   "own": true,
+   "android": false,
+   "tech": [],
+   "languages": {
+    "HTML": 11355,
+    "CSS": 1957,
+    "JavaScript": 657
+   },
+   "files": [
+    [
+     "313d6864fa",
+     "JavaScript",
+     657
+    ],
+    [
+     "3d499c04d5",
+     "HTML",
+     2791
+    ],
+    [
+     "46e3381e95",
+     "CSS",
+     1957
+    ],
+    [
+     "c48662a99f",
+     "HTML",
+     3457
+    ],
+    [
+     "c9315866a1",
+     "HTML",
+     2642
+    ],
+    [
+     "f6013a00b3",
+     "HTML",
+     559
+    ],
+    [
+     "fa006e25ee",
+     "HTML",
+     1906
+    ]
+   ],
+   "commits": [
+    {
+     "sha": "9da22ef3d5d38e9bb8825968b3a2b383caaf16ff",
+     "date": "2025-10-24T13:51:42Z",
+     "added": 446,
+     "changed": 446
+    },
+    {
+     "sha": "cc0b48df67531124a326b12feafc16efdc51d895",
+     "date": "2025-12-26T15:03:12Z",
+     "added": 0,
+     "changed": 0
+    }
+   ],
+   "total_commits": 2
+  },
+  {
+   "repo": "mo7ammednabil/library_java_project",
+   "url": "https://github.com/mo7ammednabil/library_java_project",
+   "name": "Library Java Project",
+   "description": "it's a java project using java oop ,java swing for gui and sql server for database",
+   "own": true,
+   "android": false,
+   "tech": [],
+   "languages": {
+    "Java": 101808
+   },
+   "files": [
+    [
+     "0f390a81b2",
+     "Java",
+     983
+    ],
+    [
+     "11a6a4508d",
+     "Java",
+     9033
+    ],
+    [
+     "169f73b64a",
+     "Java",
+     16710
+    ],
+    [
+     "2a406c6060",
+     "Java",
+     10557
+    ],
+    [
+     "3d409a9410",
+     "Java",
+     472
+    ],
+    [
+     "5ec387c4ae",
+     "Java",
+     14606
+    ],
+    [
+     "69b4b9ab12",
+     "Java",
+     2203
+    ],
+    [
+     "83f9ce5fca",
+     "Java",
+     1454
+    ],
+    [
+     "9c27d43556",
+     "Java",
+     973
+    ],
+    [
+     "9fa2f966f2",
+     "Java",
+     730
+    ],
+    [
+     "9fe0092940",
+     "Java",
+     298
+    ],
+    [
+     "a955bfc1fa",
+     "Java",
+     890
+    ],
+    [
+     "c32655f40c",
+     "Java",
+     18315
+    ],
+    [
+     "d2a85c6159",
+     "Java",
+     15906
+    ],
+    [
+     "dc6385986d",
+     "Java",
+     728
+    ],
+    [
+     "fe04ffccb9",
+     "Java",
+     7950
+    ]
+   ],
+   "commits": [
+    {
+     "sha": "a9fa2a2b001d799f692d4b0cdf5807cd3b0458ae",
+     "date": "2025-12-06T18:13:58Z",
+     "added": 0,
+     "changed": 0
+    },
+    {
+     "sha": "1cd30e53f4e94e6f2977367f319e4500cc01efd3",
+     "date": "2025-12-06T18:16:11Z",
+     "added": 2277,
+     "changed": 2277
+    },
+    {
+     "sha": "544431a8df1c943b5b876a26e0b1f7c9710c4a4b",
+     "date": "2025-12-25T10:11:44Z",
+     "added": 0,
+     "changed": 2277
+    },
+    {
+     "sha": "9ce34ef96ae159a3d86246632f0786788930c5ed",
+     "date": "2025-12-25T10:13:16Z",
+     "added": 2361,
+     "changed": 2361
+    },
+    {
+     "sha": "a9e05dcfb029aef40a6d3245c1996a2d58224c67",
+     "date": "2025-12-25T10:14:40Z",
+     "added": 0,
+     "changed": 2361
+    },
+    {
+     "sha": "dae0dfadfb2ea446a330b708a50cbef14645670f",
+     "date": "2025-12-25T10:15:56Z",
+     "added": 2361,
+     "changed": 2361
+    }
+   ],
+   "total_commits": 6
+  },
+  {
+   "repo": "mo7ammednabil/streamlit-ab",
+   "url": "https://github.com/mo7ammednabil/streamlit-ab",
+   "name": "Streamlit Ab",
+   "description": "",
+   "own": true,
+   "android": false,
+   "tech": [],
+   "languages": {
+    "Python": 2353
+   },
+   "files": [
+    [
+     "13cce7fd07",
+     "Python",
+     1720
+    ],
+    [
+     "2f8cea7ded",
+     "Python",
+     633
+    ]
+   ],
+   "commits": [
+    {
+     "sha": "fc228372f300990f62b474d0d36617c3ec0caa2f",
+     "date": "2025-08-28T18:56:19Z",
+     "added": 65,
+     "changed": 65
+    }
+   ],
+   "total_commits": 1
+  },
+  {
+   "repo": "mo7ammednabil/store",
+   "url": "https://github.com/mo7ammednabil/store",
+   "name": "Store",
+   "description": "",
+   "own": true,
+   "android": false,
+   "tech": [],
+   "languages": {
+    "HTML": 11355,
+    "CSS": 1957,
+    "JavaScript": 657
+   },
+   "files": [
+    [
+     "2298adb5f2",
+     "HTML",
+     559
+    ],
+    [
+     "4496d1d2dd",
+     "CSS",
+     1957
+    ],
+    [
+     "4b79406418",
+     "HTML",
+     2791
+    ],
+    [
+     "58c198d022",
+     "HTML",
+     3457
+    ],
+    [
+     "748c756b8c",
+     "JavaScript",
+     657
+    ],
+    [
+     "868220b9a8",
+     "HTML",
+     2642
+    ],
+    [
+     "c3e3acfefe",
+     "HTML",
+     1906
+    ]
+   ],
+   "commits": [
+    {
+     "sha": "73177a0d2f8f9709fe0309b32f7f02c69c3d57e8",
+     "date": "2025-04-30T17:44:54Z",
+     "added": 446,
+     "changed": 446
+    }
+   ],
+   "total_commits": 1
+  }
+ ],
+ "pulls": [
+  {
+   "repo": "mo7ammednabil/SAKANAK",
+   "number": 38,
+   "merged": true,
+   "open": false
+  }
+ ]
+}
