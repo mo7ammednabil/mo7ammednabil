@@ -61,9 +61,18 @@ def page(snapshot: dict, config: dict) -> str:
     figures = ", ".join(f"{value} {label}" for value, label in headline_figures(projects, pulls))
     languages = ", ".join(f"{name} {percent(share)}" for name, share, _ in language_shares(projects))
 
+    project_by_repo = {p["repo"].lower(): p for p in projects}
+    featured_projects = [
+        project_by_repo[name.lower()]
+        for name in config.get("featured", [])
+        if name.lower() in project_by_repo
+    ]
+    if not featured_projects:
+        featured_projects = projects
+
     cards = "\n\n".join(
         f'<a href="{p["url"]}">\n{picture("project-" + slug(p), p["name"] + " on GitHub")}\n</a>'
-        for p in projects)
+        for p in featured_projects)
 
     rows = ["| Project | My commits | Languages | Built with | Last commit |", "|---|--:|---|---|---|"]
     for p in projects:
