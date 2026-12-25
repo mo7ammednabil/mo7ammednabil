@@ -1,0 +1,21 @@
+# The only things written by hand. Everything about projects is read from GitHub.
+user = "mo7ammednabil"
+name = "Mohamed Nabil"
+name_ar = "محمد نبيل"
+tagline = "Android developer in Egypt. I build Kotlin and Jetpack Compose apps in Arabic and English."
+
+# Team repositories to include, as "owner/name". GitHub search usually finds them
+# anyway; listing one here makes sure.
+include = ["Yusef3bdulkarim/Final-Project-NewsApp-Kotlin-XML"]
+
+# Repositories to leave off the page, as "owner/name".
+exclude = []
+
+# Commits that GitHub links to your account always count. If some were made with
+# an email that isn't linked, add it here.
+emails = []
+
+[links]
+portfolio = "https://mohamednabilportfolio.vercel.app/"
+linkedin = "https://www.linkedin.com/in/mohamednabil2006/"
+email = "mohamednabilmoharm@gmail.com"
