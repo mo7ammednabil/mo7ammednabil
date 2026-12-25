@@ -9,22 +9,32 @@
   <a href="mailto:{{email}}">{{email}}</a>
 </p>
 
+## About Me
+
+I'm an Android developer focused on building modern mobile applications with **Kotlin** and **Jetpack Compose**. I enjoy turning ideas into practical products, building maintainable app architectures, and integrating reliable backend services.
+
+- **Android:** Kotlin, Jetpack Compose, MVVM, Coroutines, StateFlow
+- **Data & networking:** Room, DataStore, Retrofit, OkHttp, REST APIs
+- **Backend & services:** Firebase Authentication, Firestore, Node.js, Express
+- **Education:** Computer Science student at Damanhour University
+
 {{activity}}
 
 {{languages}}
 
-## Projects
+## Selected Projects
 
 {{projects}}
 
 ## Experience
 
-**Android Developer Intern**, Digital Egypt Pioneers Initiative (DEPI), November 2025 to July 2026. Kotlin and Jetpack Compose with MVVM, Firebase Authentication and Firestore, Retrofit, Room, and Git teamwork.
+**Android Development Trainee — Digital Egypt Pioneers Initiative (DEPI)**  
+*November 2025 – July 2026*
 
-Computer Science student at Damanhour University.
+Completed hands-on Android development training focused on Kotlin, Jetpack Compose, MVVM, Firebase, REST API integration, Room, and collaborative Git workflows.
 
 <details>
-<summary>The same information as a table</summary>
+<summary>Full project activity and language breakdown</summary>
 
 {{table}}
 
