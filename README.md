@@ -28,65 +28,25 @@
   <img src="assets/languages-wide-light.svg" width="100%" alt="Languages across my projects: Kotlin 65%, TypeScript 12%, Jupyter Notebook 11%, JavaScript 3.3%, Java 3.2%, Python 1.9%, HTML 1.7%, C++ 1.0%, CSS 0.5%, Procfile &lt;0.1%">
 </picture>
 
-## About Me
+## Projects
 
-I'm an Android developer focused on building modern mobile applications with **Kotlin** and **Jetpack Compose**. I enjoy turning ideas into practical products, building maintainable app architectures, and integrating reliable backend services.
-
-- **Android:** Kotlin, Jetpack Compose, MVVM, Coroutines, StateFlow
-- **Data & networking:** Room, DataStore, Retrofit, OkHttp, REST APIs
-- **Backend & services:** Firebase Authentication, Firestore, Node.js, Express
-- **Education:** Computer Science student at Damanhour University
-
+<a href="https://github.com/mo7ammednabil/SAKANAK">
 <picture>
-  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/sky-tall-dark.svg">
-  <source media="(max-width: 700px)" srcset="assets/sky-tall-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/sky-wide-dark.svg">
-  <img src="assets/sky-wide-light.svg" width="100%" alt="Mohamed Nabil, Android developer in Egypt. I build Kotlin and Jetpack Compose apps in Arabic and English. A star chart with one constellation for each project and one bright star for each commit.">
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/project-sakanak-tall-dark.svg">
+  <source media="(max-width: 700px)" srcset="assets/project-sakanak-tall-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-sakanak-wide-dark.svg">
+  <img src="assets/project-sakanak-wide-light.svg" width="100%" alt="Sakanak on GitHub">
 </picture>
 </a>
 
-<p align="center">
-  <a href="https://mohamednabilportfolio.vercel.app/">Portfolio</a> &nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/mohamednabil2006/">LinkedIn</a> &nbsp;&nbsp;&nbsp;
-  <a href="mailto:mohamednabilmoharm@gmail.com">mohamednabilmoharm@gmail.com</a>
-</p>
-
+<a href="https://github.com/mo7ammednabil/Algorithm-design">
 <picture>
-  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/activity-tall-dark.svg">
-  <source media="(max-width: 700px)" srcset="assets/activity-tall-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-wide-dark.svg">
-  <img src="assets/activity-wide-light.svg" width="100%" alt="91 commits, 85,385 lines of code added, 1 pull request merged, 31 projects">
-</picture>
-
-<picture>
-  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/sky-tall-dark.svg">
-  <source media="(max-width: 700px)" srcset="assets/sky-tall-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/sky-wide-dark.svg">
-  <img src="assets/sky-wide-light.svg" width="100%" alt="Mohamed Nabil, Android developer in Egypt. I build Kotlin and Jetpack Compose apps in Arabic and English. A star chart with one constellation for each project and one bright star for each commit.">
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/project-algorithm-design-tall-dark.svg">
+  <source media="(max-width: 700px)" srcset="assets/project-algorithm-design-tall-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-algorithm-design-wide-dark.svg">
+  <img src="assets/project-algorithm-design-wide-light.svg" width="100%" alt="Algorithm Design on GitHub">
 </picture>
 </a>
-
-<p align="center">
-  <a href="https://mohamednabilportfolio.vercel.app/">Portfolio</a> &nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/mohamednabil2006/">LinkedIn</a> &nbsp;&nbsp;&nbsp;
-  <a href="mailto:mohamednabilmoharm@gmail.com">mohamednabilmoharm@gmail.com</a>
-</p>
-
-<picture>
-  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/activity-tall-dark.svg">
-  <source media="(max-width: 700px)" srcset="assets/activity-tall-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-wide-dark.svg">
-  <img src="assets/activity-wide-light.svg" width="100%" alt="91 commits, 85,385 lines of code added, 1 pull request merged, 31 projects">
-</picture>
-
-<picture>
-  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/languages-tall-dark.svg">
-  <source media="(max-width: 700px)" srcset="assets/languages-tall-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-wide-dark.svg">
-  <img src="assets/languages-wide-light.svg" width="100%" alt="Languages across my projects: Kotlin 65%, TypeScript 12%, Jupyter Notebook 11%, JavaScript 3.3%, Java 3.2%, Python 1.9%, HTML 1.7%, C++ 1.0%, CSS 0.5%, Procfile &lt;0.1%">
-</picture>
-
-## Selected Projects
 
 <a href="https://github.com/mo7ammednabil/SAKANAK-APP">
 <picture>
@@ -97,12 +57,57 @@ I'm an Android developer focused on building modern mobile applications with **K
 </picture>
 </a>
 
-<a href="https://github.com/mo7ammednabil/SAKANAK">
+<a href="https://github.com/mo7ammednabil/DIP">
 <picture>
-  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/project-sakanak-tall-dark.svg">
-  <source media="(max-width: 700px)" srcset="assets/project-sakanak-tall-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/project-sakanak-wide-dark.svg">
-  <img src="assets/project-sakanak-wide-light.svg" width="100%" alt="Sakanak on GitHub">
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/project-dip-tall-dark.svg">
+  <source media="(max-width: 700px)" srcset="assets/project-dip-tall-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-dip-wide-dark.svg">
+  <img src="assets/project-dip-wide-light.svg" width="100%" alt="Dip on GitHub">
+</picture>
+</a>
+
+<a href="https://github.com/mo7ammednabil/WHACK-A-MOLE">
+<picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/project-whack-a-mole-tall-dark.svg">
+  <source media="(max-width: 700px)" srcset="assets/project-whack-a-mole-tall-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-whack-a-mole-wide-dark.svg">
+  <img src="assets/project-whack-a-mole-wide-light.svg" width="100%" alt="Whack a Mole on GitHub">
+</picture>
+</a>
+
+<a href="https://github.com/mo7ammednabil/natiga">
+<picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/project-natiga-tall-dark.svg">
+  <source media="(max-width: 700px)" srcset="assets/project-natiga-tall-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-natiga-wide-dark.svg">
+  <img src="assets/project-natiga-wide-light.svg" width="100%" alt="Natiga on GitHub">
+</picture>
+</a>
+
+<a href="https://github.com/mo7ammednabil/portfolio">
+<picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/project-portfolio-tall-dark.svg">
+  <source media="(max-width: 700px)" srcset="assets/project-portfolio-tall-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-portfolio-wide-dark.svg">
+  <img src="assets/project-portfolio-wide-light.svg" width="100%" alt="Portfolio on GitHub">
+</picture>
+</a>
+
+<a href="https://github.com/mo7ammednabil/blood-api">
+<picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/project-blood-api-tall-dark.svg">
+  <source media="(max-width: 700px)" srcset="assets/project-blood-api-tall-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-blood-api-wide-dark.svg">
+  <img src="assets/project-blood-api-wide-light.svg" width="100%" alt="Blood Api on GitHub">
+</picture>
+</a>
+
+<a href="https://github.com/mo7ammednabil/Gpa">
+<picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/project-gpa-tall-dark.svg">
+  <source media="(max-width: 700px)" srcset="assets/project-gpa-tall-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-gpa-wide-dark.svg">
+  <img src="assets/project-gpa-wide-light.svg" width="100%" alt="Gpa on GitHub">
 </picture>
 </a>
 
@@ -124,6 +129,96 @@ I'm an Android developer focused on building modern mobile applications with **K
 </picture>
 </a>
 
+<a href="https://github.com/mo7ammednabil/React-Native-Project">
+<picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/project-react-native-project-tall-dark.svg">
+  <source media="(max-width: 700px)" srcset="assets/project-react-native-project-tall-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-react-native-project-wide-dark.svg">
+  <img src="assets/project-react-native-project-wide-light.svg" width="100%" alt="React Native Project on GitHub">
+</picture>
+</a>
+
+<a href="https://github.com/mo7ammednabil/Operating-System">
+<picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/project-operating-system-tall-dark.svg">
+  <source media="(max-width: 700px)" srcset="assets/project-operating-system-tall-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-operating-system-wide-dark.svg">
+  <img src="assets/project-operating-system-wide-light.svg" width="100%" alt="Operating System on GitHub">
+</picture>
+</a>
+
+<a href="https://github.com/mo7ammednabil/multiMedai">
+<picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/project-multimedai-tall-dark.svg">
+  <source media="(max-width: 700px)" srcset="assets/project-multimedai-tall-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-multimedai-wide-dark.svg">
+  <img src="assets/project-multimedai-wide-light.svg" width="100%" alt="multiMedai on GitHub">
+</picture>
+</a>
+
+<a href="https://github.com/mo7ammednabil/DSA-Abdo">
+<picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/project-dsa-abdo-tall-dark.svg">
+  <source media="(max-width: 700px)" srcset="assets/project-dsa-abdo-tall-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-dsa-abdo-wide-dark.svg">
+  <img src="assets/project-dsa-abdo-wide-light.svg" width="100%" alt="Dsa Abdo on GitHub">
+</picture>
+</a>
+
+<a href="https://github.com/mo7ammednabil/AI-Project">
+<picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/project-ai-project-tall-dark.svg">
+  <source media="(max-width: 700px)" srcset="assets/project-ai-project-tall-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-ai-project-wide-dark.svg">
+  <img src="assets/project-ai-project-wide-light.svg" width="100%" alt="Ai Project on GitHub">
+</picture>
+</a>
+
+<a href="https://github.com/mo7ammednabil/Country-App">
+<picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/project-country-app-tall-dark.svg">
+  <source media="(max-width: 700px)" srcset="assets/project-country-app-tall-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-country-app-wide-dark.svg">
+  <img src="assets/project-country-app-wide-light.svg" width="100%" alt="Conr on GitHub">
+</picture>
+</a>
+
+<a href="https://github.com/mo7ammednabil/portfolioOld">
+<picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/project-portfolioold-tall-dark.svg">
+  <source media="(max-width: 700px)" srcset="assets/project-portfolioold-tall-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-portfolioold-wide-dark.svg">
+  <img src="assets/project-portfolioold-wide-light.svg" width="100%" alt="portfolioOld on GitHub">
+</picture>
+</a>
+
+<a href="https://github.com/mo7ammednabil/notification-app">
+<picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/project-notification-app-tall-dark.svg">
+  <source media="(max-width: 700px)" srcset="assets/project-notification-app-tall-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-notification-app-wide-dark.svg">
+  <img src="assets/project-notification-app-wide-light.svg" width="100%" alt="NotificationApp on GitHub">
+</picture>
+</a>
+
+<a href="https://github.com/mo7ammednabil/banque-misr-screen">
+<picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/project-banque-misr-screen-tall-dark.svg">
+  <source media="(max-width: 700px)" srcset="assets/project-banque-misr-screen-tall-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-banque-misr-screen-wide-dark.svg">
+  <img src="assets/project-banque-misr-screen-wide-light.svg" width="100%" alt="Bank Masr on GitHub">
+</picture>
+</a>
+
+<a href="https://github.com/Yusef3bdulkarim/Final-Project-NewsApp-Kotlin-XML">
+<picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/project-yusef3bdulkarim-final-project-newsapp-kotlin-xml-tall-dark.svg">
+  <source media="(max-width: 700px)" srcset="assets/project-yusef3bdulkarim-final-project-newsapp-kotlin-xml-tall-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-yusef3bdulkarim-final-project-newsapp-kotlin-xml-wide-dark.svg">
+  <img src="assets/project-yusef3bdulkarim-final-project-newsapp-kotlin-xml-wide-light.svg" width="100%" alt="NewsApp on GitHub">
+</picture>
+</a>
+
 <a href="https://github.com/mo7ammednabil/projectXML">
 <picture>
   <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/project-projectxml-tall-dark.svg">
@@ -141,17 +236,87 @@ I'm an Android developer focused on building modern mobile applications with **K
   <img src="assets/project-news-app-wide-light.svg" width="100%" alt="Whats Now on GitHub">
 </picture>
 </a>
+
+<a href="https://github.com/mo7ammednabil/-Emergency-App">
+<picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/project-emergency-app-tall-dark.svg">
+  <source media="(max-width: 700px)" srcset="assets/project-emergency-app-tall-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-emergency-app-wide-dark.svg">
+  <img src="assets/project-emergency-app-wide-light.svg" width="100%" alt="emergencyApp on GitHub">
+</picture>
+</a>
+
+<a href="https://github.com/mo7ammednabil/Tip-Time-App">
+<picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/project-tip-time-app-tall-dark.svg">
+  <source media="(max-width: 700px)" srcset="assets/project-tip-time-app-tall-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-tip-time-app-wide-dark.svg">
+  <img src="assets/project-tip-time-app-wide-light.svg" width="100%" alt="TipTimeTask on GitHub">
+</picture>
+</a>
+
+<a href="https://github.com/mo7ammednabil/Dice">
+<picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/project-dice-tall-dark.svg">
+  <source media="(max-width: 700px)" srcset="assets/project-dice-tall-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-dice-wide-dark.svg">
+  <img src="assets/project-dice-wide-light.svg" width="100%" alt="TaskDie on GitHub">
+</picture>
+</a>
+
+<a href="https://github.com/mo7ammednabil/Task1">
+<picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/project-task1-tall-dark.svg">
+  <source media="(max-width: 700px)" srcset="assets/project-task1-tall-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-task1-wide-dark.svg">
+  <img src="assets/project-task1-wide-light.svg" width="100%" alt="FirstApp on GitHub">
+</picture>
+</a>
+
+<a href="https://github.com/mo7ammednabil/MohamedStore">
+<picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/project-mohamedstore-tall-dark.svg">
+  <source media="(max-width: 700px)" srcset="assets/project-mohamedstore-tall-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-mohamedstore-wide-dark.svg">
+  <img src="assets/project-mohamedstore-wide-light.svg" width="100%" alt="MohamedStore on GitHub">
+</picture>
+</a>
+
+<a href="https://github.com/mo7ammednabil/library_java_project">
+<picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/project-library-java-project-tall-dark.svg">
+  <source media="(max-width: 700px)" srcset="assets/project-library-java-project-tall-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-library-java-project-wide-dark.svg">
+  <img src="assets/project-library-java-project-wide-light.svg" width="100%" alt="Library Java Project on GitHub">
+</picture>
+</a>
+
+<a href="https://github.com/mo7ammednabil/streamlit-ab">
+<picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/project-streamlit-ab-tall-dark.svg">
+  <source media="(max-width: 700px)" srcset="assets/project-streamlit-ab-tall-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-streamlit-ab-wide-dark.svg">
+  <img src="assets/project-streamlit-ab-wide-light.svg" width="100%" alt="Streamlit Ab on GitHub">
+</picture>
+</a>
+
+<a href="https://github.com/mo7ammednabil/store">
+<picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/project-store-tall-dark.svg">
+  <source media="(max-width: 700px)" srcset="assets/project-store-tall-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-store-wide-dark.svg">
+  <img src="assets/project-store-wide-light.svg" width="100%" alt="Store on GitHub">
+</picture>
+</a>
+
 ## Experience
 
-**Android Development Trainee — Digital Egypt Pioneers Initiative (DEPI)**  
-*November 2025 – July 2026*
-
-Completed hands-on Android development training focused on Kotlin, Jetpack Compose, MVVM, Firebase, REST API integration, Room, and collaborative Git workflows.
+**Android Developer Intern**, Digital Egypt Pioneers Initiative (DEPI), November 2025 to July 2026. Kotlin and Jetpack Compose with MVVM, Firebase Authentication and Firestore, Retrofit, Room, and Git teamwork.
 
 Computer Science student at Damanhour University.
 
 <details>
-<summary>Full project activity and language breakdown</summary>
+<summary>The same information as a table</summary>
 
 | Project | My commits | Languages | Built with | Last commit |
 |---|--:|---|---|---|
