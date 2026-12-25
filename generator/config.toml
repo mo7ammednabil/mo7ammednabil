@@ -2,11 +2,21 @@
 user = "mo7ammednabil"
 name = "Mohamed Nabil"
 name_ar = "محمد نبيل"
-tagline = "Android developer in Egypt. I build Kotlin and Jetpack Compose apps in Arabic and English."
+tagline = "Android developer focused on Kotlin, Jetpack Compose, and reliable mobile applications."
 
 # Team repositories to include, as "owner/name". GitHub search usually finds them
 # anyway; listing one here makes sure.
 include = ["Yusef3bdulkarim/Final-Project-NewsApp-Kotlin-XML"]
+
+# Keep the profile focused: these repositories appear as the featured project cards.
+featured = [
+  "mo7ammednabil/SAKANAK-APP",
+  "mo7ammednabil/SAKANAK",
+  "mo7ammednabil/ClothesShop",
+  "mo7ammednabil/Plants-App",
+  "mo7ammednabil/projectXML",
+  "mo7ammednabil/News-App",
+]
 
 # Repositories to leave off the page, as "owner/name".
 exclude = []
