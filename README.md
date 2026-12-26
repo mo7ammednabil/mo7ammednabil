@@ -4,7 +4,7 @@
   <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/sky-tall-dark.svg">
   <source media="(max-width: 700px)" srcset="assets/sky-tall-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/sky-wide-dark.svg">
-  <img src="assets/sky-wide-light.svg" width="100%" alt="Mohamed Nabil, Android developer in Egypt. I build Kotlin and Jetpack Compose apps in Arabic and English. A star chart with one constellation for each project and one bright star for each commit.">
+  <img src="assets/sky-wide-light.svg" width="100%" alt="Mohamed Nabil, Software Engineer in Egypt building reliable, user-focused applications with Kotlin, Jetpack Compose, clean architecture, and modern development practices. A star chart with one constellation for each project and one bright star for each commit.">
 </picture>
 </a>
 
@@ -18,7 +18,7 @@
   <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/activity-tall-dark.svg">
   <source media="(max-width: 700px)" srcset="assets/activity-tall-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-wide-dark.svg">
-  <img src="assets/activity-wide-light.svg" width="100%" alt="91 commits, 1 pull request merged, 31 projects, 7 languages">
+  <img src="assets/activity-wide-light.svg" width="100%" alt="91 commits, 1 PRs merged, 31 projects, 7 languages, 0d Current streak, 4d Max streak">
 </picture>
 
 <picture>
@@ -26,6 +26,15 @@
   <source media="(max-width: 700px)" srcset="assets/languages-tall-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/languages-wide-dark.svg">
   <img src="assets/languages-wide-light.svg" width="100%" alt="Languages across my projects: Kotlin 77%, Java 6.9%, JavaScript 6.8%, Python 3.4%, HTML 2.9%, C++ 2.1%, CSS 1.0%">
+</picture>
+
+## Experience
+
+<picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/experience-tall-dark.svg">
+  <source media="(max-width: 700px)" srcset="assets/experience-tall-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/experience-wide-dark.svg">
+  <img src="assets/experience-wide-light.svg" width="100%" alt="Professional experience at DEPI: Android development using Kotlin, Jetpack Compose, MVVM, Firebase, Retrofit, Room and Coroutines.">
 </picture>
 
 ## Projects
@@ -121,16 +130,10 @@
 | [Streamlit Ab](https://github.com/mo7ammednabil/streamlit-ab) | 1 | Python |  | 28 Aug 2025 |
 | [Store](https://github.com/mo7ammednabil/store) | 1 | HTML, CSS, JavaScript |  | 30 Apr 2025 |
 
-91 commits, 1 pull request merged, 31 projects, 7 languages.
+91 commits, 1 PRs merged, 31 projects, 7 languages, 0d Current streak, 4d Max streak.
 
 Languages: Kotlin 77%, Java 6.9%, JavaScript 6.8%, Python 3.4%, HTML 2.9%, C++ 2.1%, CSS 1.0%.
 
 </details>
-
-## Experience
-
-**Android Developer Intern**, Digital Egypt Pioneers Initiative (DEPI), November 2025 to July 2026. Kotlin and Jetpack Compose with MVVM, Firebase Authentication and Firestore, Retrofit, Room, and Git teamwork.
-
-Computer Science student at Damanhour University.
 
 <sub>This page is rebuilt every day from my repositories by <a href="generator">this script</a>.</sub>
