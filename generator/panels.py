@@ -111,7 +111,7 @@ def draw_activity(projects: list, pulls: list, theme: dict, layout: str, today: 
                   timezone_name: str = "Africa/Cairo") -> str:
     wide = layout == "wide"
     figures = headline_figures(projects, pulls, today, timezone_name)
-    width, height = (1000, 390) if wide else (640, 646)
+    width, height = (1000, 390) if wide else (640, 800)
     canvas = Canvas(width, height, ", ".join(f"{value} {label}" for value, label in figures))
     background(canvas, theme, glow_at=(0.5, 0.0))
     left = 46 if wide else 38
@@ -132,7 +132,7 @@ def draw_activity(projects: list, pulls: list, theme: dict, layout: str, today: 
             canvas.text(x, y, value, "display", 52, theme["ink"])
             label_size = min(20.0, (cell - 12) * 20 / max(1.0, measure(label, "body", 20)))
             canvas.text(x, y + 38, label, "body", label_size, theme["muted"])
-        top, base, label_size, axis_size = 362, 578, 23, 18
+        top, base, label_size, axis_size = 500, 700, 23, 18
 
     canvas.add(f'<path d="M{left} {top - 30}H{width - left}" stroke="{theme["edge"]}"/>')
     canvas.text(left, top + 8, "Commits per month over the last year", "medium", label_size, theme["muted"])
