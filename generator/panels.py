@@ -43,19 +43,9 @@ def language_shares(projects: list) -> list[tuple[str, float, list[str]]]:
     return [(k, sizes[k] / total, used[k]) for k in sorted(sizes, key=lambda k: (-sizes[k], k))]
 
 
-def commit_streaks(projects: list, today: date, timezone_name: str = "Africa/Cairo") -> tuple[int, int]:
-    """Return current and longest consecutive commit-day streaks."""
-    zone = ZoneInfo(timezone_name)
-    active_days: set[date] = set()
-    for project in projects:
-        for commit in project["commits"]:
-            try:
-                stamp = datetime.fromisoformat(commit["date"].replace("Z", "+00:00"))
-                if stamp.tzinfo is None:
-                    stamp = stamp.replace(tzinfo=ZoneInfo("UTC"))
-                active_days.add(stamp.astimezone(zone).date())
-            except (KeyError, TypeError, ValueError):
-                continue
+def contribution_streaks(contribution_days: list[str], today: date) -> tuple[int, int]:
+    """Return current and longest streak from GitHub's official contribution calendar."""
+    active_days = {date.fromisoformat(day[:10]) for day in contribution_days}
     longest = run = 0
     previous = None
     for active in sorted(active_days):
@@ -71,11 +61,12 @@ def commit_streaks(projects: list, today: date, timezone_name: str = "Africa/Cai
 
 
 def headline_figures(projects: list, pulls: list, today: date,
-                     timezone_name: str = "Africa/Cairo") -> list[tuple[str, str]]:
+                     timezone_name: str = "Africa/Cairo",
+                     contribution_days: list[str] | None = None) -> list[tuple[str, str]]:
     commits = sum(len(p["commits"]) for p in projects)
     merged = sum(1 for p in pulls if p["merged"])
     languages = len({language for p in projects for language in p["languages"]})
-    current_streak, max_streak = commit_streaks(projects, today, timezone_name)
+    current_streak, max_streak = contribution_streaks(contribution_days or [], today)
     figures = [(f"{commits:,}", plural(commits, "commit"))]
     if merged:
         figures.append((f"{merged:,}", "PR merged" if merged == 1 else "PRs merged"))
@@ -87,8 +78,8 @@ def headline_figures(projects: list, pulls: list, today: date,
     figures.extend([
         (f"{len(projects):,}", plural(len(projects), "project")),
         (f"{languages:,}", plural(languages, "language")),
-        (f"{current_streak}d", "Current streak"),
-        (f"{max_streak}d", "Max streak"),
+        (str(current_streak), "Current streak"),
+        (str(max_streak), "Max streak"),
     ])
     return figures
 
@@ -109,9 +100,9 @@ def monthly_commits(projects: list, today: date, months: int = 12) -> list[tuple
 # ---------------------------------------------------------------- activity
 
 def draw_activity(projects: list, pulls: list, theme: dict, layout: str, today: date,
-                  timezone_name: str = "Africa/Cairo") -> str:
+                  timezone_name: str = "Africa/Cairo", contribution_days: list[str] | None = None) -> str:
     wide = layout == "wide"
-    figures = headline_figures(projects, pulls, today, timezone_name)
+    figures = headline_figures(projects, pulls, today, timezone_name, contribution_days)
     width, height = (1000, 390) if wide else (640, 800)
     canvas = Canvas(width, height, ", ".join(f"{value} {label}" for value, label in figures))
     background(canvas, theme, glow_at=(0.5, 0.0))
