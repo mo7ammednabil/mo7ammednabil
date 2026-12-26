@@ -93,9 +93,9 @@
 | [Algorithm Design](https://github.com/mo7ammednabil/Algorithm-design) | 5 | C++ |  | 24 Dec 2026 |
 | [Sakanak App](https://github.com/mo7ammednabil/SAKANAK-APP) | 12 | Kotlin | Jetpack Compose, MVVM, Navigation, Retrofit, OkHttp, DataStore, Coil, Coroutines | 22 Dec 2026 |
 | [DIP](https://github.com/mo7ammednabil/DIP) | 4 | Python |  | 22 Dec 2026 |
-| [Whack a Mole](https://github.com/mo7ammednabil/WHACK-A-MOLE) | 1 | C++ |  | 21 Dec 2026 |
+| [Whack a Mole](https://github.com/mo7ammednabil/WHACK-A-MOLE) | 1 | C++ |  | 20 Dec 2026 |
 | [Natiga](https://github.com/mo7ammednabil/natiga) | 3 | CSS, HTML, JavaScript |  | 28 Jul 2026 |
-| [Portfolio](https://github.com/mo7ammednabil/portfolio) | 9 | JavaScript, CSS, HTML | React, Vite, Tailwind CSS, Framer Motion, Three.js | 1 Jul 2026 |
+| [Portfolio](https://github.com/mo7ammednabil/portfolio) | 9 | JavaScript, CSS, HTML | React, Vite, Tailwind CSS, Framer Motion, Three.js | 30 Jun 2026 |
 | [Blood API](https://github.com/mo7ammednabil/blood-api) | 2 | JavaScript | Express | 23 Jun 2026 |
 | [GPA](https://github.com/mo7ammednabil/Gpa) | 4 | HTML |  | 21 Jun 2026 |
 | [ClothesShop](https://github.com/mo7ammednabil/ClothesShop) | 1 | Kotlin | Jetpack Compose, MVVM, Navigation | 10 Jun 2026 |
