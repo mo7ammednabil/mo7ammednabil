@@ -18,7 +18,7 @@
   <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/activity-tall-dark.svg">
   <source media="(max-width: 700px)" srcset="assets/activity-tall-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-wide-dark.svg">
-  <img src="assets/activity-wide-light.svg" width="100%" alt="91 commits, 1 PR merged, 31 projects, 7 languages, 0d Current streak, 4d Max streak">
+  <img src="assets/activity-wide-light.svg" width="100%" alt="91 commits, 1 PR merged, 31 projects, 7 languages, 7 Current streak, 7 Max streak">
 </picture>
 
 <picture>
@@ -130,7 +130,7 @@
 | [Streamlit Ab](https://github.com/mo7ammednabil/streamlit-ab) | 1 | Python |  | 28 Aug 2025 |
 | [Store](https://github.com/mo7ammednabil/store) | 1 | HTML, CSS, JavaScript |  | 30 Apr 2025 |
 
-91 commits, 1 PR merged, 31 projects, 7 languages, 0d Current streak, 4d Max streak.
+91 commits, 1 PR merged, 31 projects, 7 languages, 7 Current streak, 7 Max streak.
 
 Languages: Kotlin 77%, Java 6.9%, JavaScript 6.8%, Python 3.4%, HTML 2.9%, C++ 2.1%, CSS 1.0%.
 
