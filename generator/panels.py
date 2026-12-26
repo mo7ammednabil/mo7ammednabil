@@ -1,7 +1,8 @@
 """The panels under the sky: activity, languages and one card per project."""
 from __future__ import annotations
 
-from datetime import date
+from datetime import date, datetime, timedelta
+from zoneinfo import ZoneInfo
 
 from sky import background, constellation, main_language
 from theme import color
@@ -42,17 +43,52 @@ def language_shares(projects: list) -> list[tuple[str, float, list[str]]]:
     return [(k, sizes[k] / total, used[k]) for k in sorted(sizes, key=lambda k: (-sizes[k], k))]
 
 
-def headline_figures(projects: list, pulls: list) -> list[tuple[str, str]]:
+def commit_streaks(projects: list, today: date, timezone_name: str = "Africa/Cairo") -> tuple[int, int]:
+    """Return current and longest consecutive commit-day streaks."""
+    zone = ZoneInfo(timezone_name)
+    active_days: set[date] = set()
+    for project in projects:
+        for commit in project["commits"]:
+            try:
+                stamp = datetime.fromisoformat(commit["date"].replace("Z", "+00:00"))
+                if stamp.tzinfo is None:
+                    stamp = stamp.replace(tzinfo=ZoneInfo("UTC"))
+                active_days.add(stamp.astimezone(zone).date())
+            except (KeyError, TypeError, ValueError):
+                continue
+    longest = run = 0
+    previous = None
+    for active in sorted(active_days):
+        run = run + 1 if previous and active == previous + timedelta(days=1) else 1
+        longest = max(longest, run)
+        previous = active
+    anchor = today if today in active_days else today - timedelta(days=1)
+    current = 0
+    while anchor in active_days:
+        current += 1
+        anchor -= timedelta(days=1)
+    return current, longest
+
+
+def headline_figures(projects: list, pulls: list, today: date,
+                     timezone_name: str = "Africa/Cairo") -> list[tuple[str, str]]:
     commits = sum(len(p["commits"]) for p in projects)
     merged = sum(1 for p in pulls if p["merged"])
     languages = len({language for p in projects for language in p["languages"]})
+    current_streak, max_streak = commit_streaks(projects, today, timezone_name)
     figures = [(f"{commits:,}", plural(commits, "commit"))]
     if merged:
-        figures.append((f"{merged:,}", plural(merged, "pull request") + " merged"))
+        figures.append((f"{merged:,}", "PRs merged"))
     elif pulls:
-        figures.append((f"{len(pulls):,}", plural(len(pulls), "pull request") + " opened"))
-    figures.append((f"{len(projects):,}", plural(len(projects), "project")))
-    figures.append((f"{languages:,}", plural(languages, "language")))
+        figures.append((f"{len(pulls):,}", "PRs opened"))
+    else:
+        figures.append(("0", "PRs merged"))
+    figures.extend([
+        (f"{len(projects):,}", plural(len(projects), "project")),
+        (f"{languages:,}", plural(languages, "language")),
+        (f"{current_streak}d", "Current streak"),
+        (f"{max_streak}d", "Max streak"),
+    ])
     return figures
 
 
@@ -71,9 +107,10 @@ def monthly_commits(projects: list, today: date, months: int = 12) -> list[tuple
 
 # ---------------------------------------------------------------- activity
 
-def draw_activity(projects: list, pulls: list, theme: dict, layout: str, today: date) -> str:
+def draw_activity(projects: list, pulls: list, theme: dict, layout: str, today: date,
+                  timezone_name: str = "Africa/Cairo") -> str:
     wide = layout == "wide"
-    figures = headline_figures(projects, pulls)
+    figures = headline_figures(projects, pulls, today, timezone_name)
     width, height = (1000, 390) if wide else (640, 646)
     canvas = Canvas(width, height, ", ".join(f"{value} {label}" for value, label in figures))
     background(canvas, theme, glow_at=(0.5, 0.0))
@@ -84,14 +121,17 @@ def draw_activity(projects: list, pulls: list, theme: dict, layout: str, today: 
         cell = inner / len(figures)
         for i, (value, label) in enumerate(figures):
             x = left + i * cell
-            canvas.text(x, 80, value, "display", 46, theme["ink"])
-            canvas.text(x, 110, label, "body", 17, theme["muted"])
+            canvas.text(x, 80, value, "display", 43, theme["ink"])
+            label_size = min(16.0, 145 * 16 / max(1.0, measure(label, "body", 16)))
+            canvas.text(x, 110, label, "body", label_size, theme["muted"])
         top, base, label_size, axis_size = 162, 322, 17, 14
     else:
+        cell = inner / 3
         for i, (value, label) in enumerate(figures):
-            x, y = left + (i % 2) * inner / 2, 92 + (i // 2) * 128
-            canvas.text(x, y, value, "display", 56, theme["ink"])
-            canvas.text(x, y + 38, label, "body", 23, theme["muted"])
+            x, y = left + (i % 3) * cell, 92 + (i // 3) * 128
+            canvas.text(x, y, value, "display", 52, theme["ink"])
+            label_size = min(20.0, (cell - 12) * 20 / max(1.0, measure(label, "body", 20)))
+            canvas.text(x, y + 38, label, "body", label_size, theme["muted"])
         top, base, label_size, axis_size = 362, 578, 23, 18
 
     canvas.add(f'<path d="M{left} {top - 30}H{width - left}" stroke="{theme["edge"]}"/>')
@@ -116,6 +156,72 @@ def draw_activity(projects: list, pulls: list, theme: dict, layout: str, today: 
             canvas.text(x + bar / 2, base + 2 * axis_size + 18, str(year), "body", axis_size,
                         theme["muted"], "middle")
     canvas.add(f'<path d="M{left} {base + 0.5}H{width - left}" stroke="{theme["muted"]}" opacity="0.5"/>')
+    return canvas.svg()
+
+
+# ---------------------------------------------------------------- experience
+
+def draw_experience(theme: dict, layout: str) -> str:
+    """Render the DEPI experience card in the portfolio's navy-and-gold design."""
+    wide = layout == "wide"
+    width, height = (1000, 500) if wide else (640, 760)
+    left = 46 if wide else 38
+    canvas = Canvas(width, height, "Professional experience: Android Developer Intern at DEPI")
+    background(canvas, theme, glow_at=(0.08, 0.0))
+    canvas.add(f'<path d="M{left} 38h38" stroke="{theme["gold"]}" stroke-width="1.5"/>')
+    canvas.text(left + 50, 43, "EXPERIENCE", "medium", 13 if wide else 16, theme["gold"])
+    title_size = 43 if wide else 47
+    canvas.text(left, 112 if wide else 122, "Professional", "display", title_size, theme["ink"])
+    canvas.text(left, 164 if wide else 179, "Experience", "italic", title_size, theme["gold"])
+
+    card_x, card_y = left, 190 if wide else 220
+    card_w, card_h = width - 2 * left, 250 if wide else 450
+    canvas.add(f'<rect x="{card_x}" y="{card_y}" width="{card_w}" height="{card_h}" rx="13" '
+               f'fill="{theme["sky"]}" fill-opacity="0.76" stroke="{theme["edge"]}" stroke-width="1.4"/>')
+    text_x = card_x + 28
+    role_y = card_y + (47 if wide else 52)
+    icon_y = card_y + 23
+    canvas.add(f'<rect x="{text_x}" y="{icon_y}" width="30" height="30" rx="5" '
+               f'fill="none" stroke="{theme["gold"]}" stroke-width="1.2"/>'
+               f'<path d="M{text_x + 7} {icon_y + 11}h16v11h-16z M{text_x + 11} {icon_y + 11}v-4h8v4" '
+               f'fill="none" stroke="{theme["gold"]}" stroke-width="1.2"/>')
+    canvas.text(text_x + 44, role_y, "Android Developer Intern", "display", 22 if wide else 24, theme["ink"])
+    canvas.text(text_x + 44, card_y + (78 if wide else 88),
+                "Digital Egypt Pioneers Initiative (DEPI)", "body", 15 if wide else 19, theme["muted"])
+    canvas.text(card_x + card_w - 26, role_y, "NOV 2025 — JUL 2026",
+                "medium", 13 if wide else 15, theme["gold"], "end")
+
+    divider_y = card_y + (103 if wide else 120)
+    canvas.add(f'<path d="M{text_x} {divider_y}H{card_x + card_w - 28}" stroke="{theme["edge"]}"/>')
+    details = [
+        "Kotlin and Jetpack Compose app development",
+        "MVVM architecture and maintainable UI",
+        "Firebase Authentication and Firestore",
+        "REST API integration using Retrofit",
+        "Room for local persistence and caching",
+        "Coroutines for asynchronous operations",
+        "Git and GitHub team collaboration",
+        "Debugging and app reliability improvements",
+    ]
+    if wide:
+        columns = [text_x + 2, card_x + card_w / 2 + 5]
+        first_y, row_gap = divider_y + 34, 34
+        for index, detail in enumerate(details):
+            col, row = (0, index) if index < 4 else (1, index - 4)
+            x, y = columns[col], first_y + row * row_gap
+            canvas.add(f'<circle cx="{x + 3}" cy="{y - 5}" r="3" fill="{theme["gold"]}"/>')
+            canvas.text(x + 16, y, detail, "body", 15, theme["muted"])
+    else:
+        first_y, row_gap = divider_y + 37, 37
+        for index, detail in enumerate(details):
+            y = first_y + index * row_gap
+            canvas.add(f'<circle cx="{text_x + 3}" cy="{y - 6}" r="3.5" fill="{theme["gold"]}"/>')
+            canvas.text(text_x + 18, y, detail, "body", 17, theme["muted"])
+
+    education_y = 474 if wide else 720
+    canvas.text(left, education_y, "EDUCATION", "medium", 12 if wide else 15, theme["gold"])
+    canvas.text(left + (105 if wide else 132), education_y,
+                "Computer Science · Damanhour University", "body", 14 if wide else 18, theme["muted"])
     return canvas.svg()
 
 

@@ -1,8 +1,8 @@
 # The only things written by hand. Everything about projects is read from GitHub.
 user = "mo7ammednabil"
 name = "Mohamed Nabil"
-name_ar = "محمد نبيل"
-tagline = "Android developer in Egypt. I build Kotlin and Jetpack Compose apps in Arabic and English."
+tagline = "Software Engineer in Egypt building reliable, user-focused applications with Kotlin, Jetpack Compose, clean architecture, and modern development practices."
+timezone = "Africa/Cairo"
 
 # Projects that get their own card, in this order. There are six places; any
 # left free go to the largest projects.

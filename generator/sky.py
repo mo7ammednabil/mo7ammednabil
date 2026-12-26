@@ -11,11 +11,11 @@ from typeset import Canvas, measure, wrap
 LAYOUTS = {
     "wide": {
         "width": 1000, "height": 720, "title": (0, 0, 486, 278), "margin": 46, "anchor": (715, 290), "constellations": 12, "size": 1.0,
-        "name": 56, "arabic": 29, "tagline": 19, "label": 21, "label_width": 230, "sub": 14, "note": 15, "star": 1.0,
+        "name": 56, "tagline": 19, "label": 21, "label_width": 230, "sub": 14, "note": 15, "star": 1.0,
     },
     "tall": {
         "width": 640, "height": 1180, "title": (0, 0, 640, 290), "margin": 38, "anchor": (380, 500), "constellations": 8, "size": 0.72,
-        "name": 62, "arabic": 33, "tagline": 25, "label": 29, "label_width": 300, "sub": 21, "note": 21, "star": 1.3,
+        "name": 62, "tagline": 25, "label": 29, "label_width": 300, "sub": 21, "note": 21, "star": 1.3,
     },
 }
 MAX_COMMIT_STARS = 120
@@ -254,9 +254,7 @@ def draw_sky(projects: list, config: dict, theme: dict, layout_name: str, arrang
     left = layout["margin"]
     y = 62 + layout["name"] * 0.78
     canvas.text(left, y, config["name"], "display", layout["name"], theme["ink"])
-    y += layout["arabic"] * 1.65
-    canvas.text(left, y, config["name_ar"], "arabic", layout["arabic"], theme["gold"])
-    y += layout["tagline"] * 2.3
+    y += layout["tagline"] * 1.45
     wrap_width = 400 if layout_name == "wide" else layout["width"] - 2 * left
     for line in wrap(config["tagline"], "body", layout["tagline"], wrap_width, 4):
         canvas.text(left, y, line, "body", layout["tagline"], theme["muted"])

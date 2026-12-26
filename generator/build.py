@@ -10,13 +10,14 @@ import json
 import os
 import re
 import tomllib
-from datetime import date, datetime, timezone
+from datetime import date, datetime
 from html import escape
+from zoneinfo import ZoneInfo
 from pathlib import Path
 
 from collect import GitHub, collect
-from panels import (draw_activity, draw_languages, draw_project, headline_figures, language_shares,
-                    percent, short_date)
+from panels import (draw_activity, draw_experience, draw_languages, draw_project, headline_figures,
+                    language_shares, percent, short_date)
 from sky import arrange, charted, draw_sky, footer, weight
 from theme import THEMES
 
@@ -56,8 +57,10 @@ def artwork(snapshot: dict, config: dict, today: date) -> dict[str, str]:
         for mode, theme in THEMES.items():
             end = f"{layout}-{mode}.svg"
             files[f"sky-{end}"] = draw_sky(projects, config, theme, layout, arranged)
-            files[f"activity-{end}"] = draw_activity(projects, pulls, theme, layout, today)
+            files[f"activity-{end}"] = draw_activity(
+                projects, pulls, theme, layout, today, config.get("timezone", "Africa/Cairo"))
             files[f"languages-{end}"] = draw_languages(ordered(projects, config), theme, layout)
+            files[f"experience-{end}"] = draw_experience(theme, layout)
             for project in cards:
                 files[f"project-{slug(project)}-{end}"] = draw_project(project, pulls, theme, layout)
     return files
@@ -73,9 +76,11 @@ def picture(stem: str, alt: str) -> str:
             f"</picture>")
 
 
-def page(snapshot: dict, config: dict) -> str:
+def page(snapshot: dict, config: dict, today: date) -> str:
     projects, pulls = snapshot["projects"], snapshot["pulls"]
-    figures = ", ".join(f"{value} {label}" for value, label in headline_figures(projects, pulls))
+    timezone_name = config.get("timezone", "Africa/Cairo")
+    figures = ", ".join(
+        f"{value} {label}" for value, label in headline_figures(projects, pulls, today, timezone_name))
     languages = ", ".join(f"{name} {percent(share)}"
                           for name, share, _ in language_shares(ordered(projects, config)))
 
@@ -96,6 +101,7 @@ def page(snapshot: dict, config: dict) -> str:
                               f"constellation for each project and one bright star for each commit."),
         "activity": picture("activity", figures),
         "languages": picture("languages", "Languages across my projects: " + languages),
+        "experience": picture("experience", "Professional experience at DEPI: Android development using Kotlin, Jetpack Compose, MVVM, Firebase, Retrofit, Room and Coroutines."),
         "projects": cards,
         "count": str(len(projects)),
         "table": "\n".join(rows) + f"\n\n{figures}.\n\nLanguages: {languages}.",
@@ -130,7 +136,8 @@ def main() -> None:
     if not snapshot["projects"]:
         raise SystemExit("No projects with your commits were found, so the page was left as it is.")
 
-    files = artwork(snapshot, config, datetime.now(timezone.utc).date())
+    today = datetime.now(ZoneInfo(config.get("timezone", "Africa/Cairo"))).date()
+    files = artwork(snapshot, config, today)
     assets = ROOT / "assets"
     assets.mkdir(exist_ok=True)
     for stale in assets.glob("*.svg"):
@@ -138,7 +145,7 @@ def main() -> None:
             stale.unlink()
     for name, svg in files.items():
         (assets / name).write_text(svg, encoding="utf-8")
-    (ROOT / "README.md").write_text(page(snapshot, config), encoding="utf-8")
+    (ROOT / "README.md").write_text(page(snapshot, config, today), encoding="utf-8")
     if not args.snapshot:
         saved.parent.mkdir(exist_ok=True)
         saved.write_text(dump(snapshot), encoding="utf-8")
