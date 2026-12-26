@@ -78,9 +78,10 @@ def headline_figures(projects: list, pulls: list, today: date,
     current_streak, max_streak = commit_streaks(projects, today, timezone_name)
     figures = [(f"{commits:,}", plural(commits, "commit"))]
     if merged:
-        figures.append((f"{merged:,}", "PRs merged"))
+        figures.append((f"{merged:,}", "PR merged" if merged == 1 else "PRs merged"))
     elif pulls:
-        figures.append((f"{len(pulls):,}", "PRs opened"))
+        opened = len(pulls)
+        figures.append((f"{opened:,}", "PR opened" if opened == 1 else "PRs opened"))
     else:
         figures.append(("0", "PRs merged"))
     figures.extend([
