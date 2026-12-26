@@ -7,6 +7,7 @@ LANGUAGE_COLORS = {
     "Kotlin":     ("#9887ef", "#6a4ce2"),
     "JavaScript": ("#d28e05", "#f2a600"),
     "C++":        ("#e24d8b", "#ee7fac"),
+    "Python":     ("#0aac23", "#008a17"),
     "TypeScript": ("#338ced", "#257de0"),
     "HTML":       ("#eb6263", "#ec4647"),
     "CSS":        ("#00a888", "#00b894"),

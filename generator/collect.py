@@ -14,7 +14,8 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-from detect import app_name, is_android, is_build_file, language_of, tech_stack
+from detect import (app_name, is_android, is_build_file, language_of, notebook_code_size, readme_summary,
+                    tech_stack)
 
 API = "https://api.github.com"
 
@@ -71,8 +72,10 @@ def _seconds_to_wait(error: urllib.error.HTTPError, attempt: int) -> float | Non
 def collect(github: GitHub, config: dict, previous: dict | None) -> dict:
     user = config["user"]
     emails = {e.lower() for e in config.get("emails", [])}
-    # A commit never changes, so sizes fetched on an earlier run can be reused.
-    known = {c["sha"]: c for p in (previous or {}).get("projects", []) for c in p["commits"]}
+    # Commits and notebooks never change once written, so earlier results are reused.
+    before = (previous or {}).get("projects", [])
+    known = {c["sha"]: c for p in before for c in p["commits"] if "touched" in c}
+    notebooks = {f[3]: f[2] for p in before for f in p["files"] if len(f) == 4}
 
     pulls = [i for page in github.pages("/search/issues", q=f"author:{user} is:pr") for i in page["items"]]
     searched = [i for page in github.pages("/search/commits", q=f"author:{user}") for i in page["items"]]
@@ -90,7 +93,7 @@ def collect(github: GitHub, config: dict, previous: dict | None) -> dict:
             continue
         seen.add(name.lower())
         try:
-            project = _project(github, name, user, emails, known)
+            project = _project(github, name, user, emails, known, notebooks)
         except urllib.error.HTTPError as error:
             if error.code not in (404, 409, 451):  # gone, empty or blocked
                 raise
@@ -110,7 +113,11 @@ def collect(github: GitHub, config: dict, previous: dict | None) -> dict:
     }
 
 
-def _project(github: GitHub, name: str, user: str, emails: set, known: dict) -> dict | None:
+def _short(text: str) -> str:
+    return hashlib.sha1(text.encode()).hexdigest()[:10]
+
+
+def _project(github: GitHub, name: str, user: str, emails: set, known: dict, notebooks: dict) -> dict | None:
     repo = github.get(f"/repos/{name}")
     full, branch = repo["full_name"], repo["default_branch"]
     own = repo["owner"]["login"].lower() == user.lower()
@@ -126,50 +133,94 @@ def _project(github: GitHub, name: str, user: str, emails: set, known: dict) -> 
             or c["commit"]["author"]["email"].lower() in emails]
     if not mine:
         return None
+    history = [known.get(c["sha"]) or _commit_facts(github, full, c["sha"], c["commit"]["author"]["date"])
+               for c in mine]
 
     tree = github.get(f"/repos/{full}/git/trees/{urllib.parse.quote(branch)}", recursive=1)["tree"]
-    sizes = {e["path"]: e.get("size", 0) for e in tree if e["type"] == "blob"}
-    paths = list(sizes)
+    blobs = {e["path"]: e for e in tree if e["type"] == "blob"}
+    paths = list(blobs)
+    shared = len(mine) < len(commits)
+    if shared:  # other people's work is in here too: describe the part I worked on
+        touched = {digest for commit in history for digest in commit["touched"]}
+        paths = [p for p in paths if _short(p) in touched]
+
     build_files = sorted((p for p in paths if is_build_file(p)), key=lambda p: (p.count("/"), p))[:30]
     texts = {}
     for path in build_files:
-        content = github.get(f"/repos/{full}/contents/{urllib.parse.quote(path)}", ref=branch)["content"]
-        texts[path] = base64.b64decode(content).decode("utf-8", "replace")
+        texts[path] = _decode(github.get(f"/repos/{full}/contents/{urllib.parse.quote(path)}", ref=branch))
 
-    history = [known.get(c["sha"]) or _commit_size(github, full, c["sha"], c["commit"]["author"]["date"])
-               for c in mine]
+    files, languages = [], {}
+    for path in sorted(paths):
+        language = language_of(path)
+        if not language:
+            continue
+        blob, size = blobs[path]["sha"][:12], blobs[path].get("size", 0)
+        if path.endswith(".ipynb"):
+            size = notebooks.get(blob)
+            if size is None:
+                size = notebook_code_size(_decode(github.get(f"/repos/{full}/git/blobs/{blobs[path]['sha']}")))
+        files.append([_short(path), language, size, blob])
+        languages[language] = languages.get(language, 0) + size
+    files.sort()  # by path hash, so any sample of them is spread across the project
+
+    description = (repo.get("description") or "").strip()
+    if not description:
+        try:
+            description = readme_summary(_decode(github.get(f"/repos/{full}/readme")))
+        except urllib.error.HTTPError as error:
+            if error.code != 404:
+                raise
+
+    title = readable(repo["name"])
     return {
         "repo": full,
         "url": repo["html_url"],
-        "name": app_name(texts) or readable(repo["name"]),
-        "description": (repo.get("description") or "").strip(),
+        "name": (app_name(texts) or title) if len(title) > 22 else title,
+        "description": description,
         "own": own,
+        "shared": shared,
         "android": is_android(paths),
         "tech": tech_stack(paths, texts),
-        "languages": github.get(f"/repos/{full}/languages"),
-        "files": sorted([hashlib.sha1(p.encode()).hexdigest()[:10], language_of(p), sizes[p]]
-                        for p in paths if language_of(p)),
+        "languages": languages,
+        "files": files,
         "commits": sorted(history, key=lambda c: (c["date"], c["sha"])),
         "total_commits": len(commits),
     }
 
 
-def _commit_size(github: GitHub, repo: str, sha: str, date: str) -> dict:
-    """Lines added and changed in source files; lock files and assets don't count."""
-    added = changed = 0
+def _decode(reply: dict) -> str:
+    data = base64.b64decode(reply["content"])
+    if data[:2] in (b"\xff\xfe", b"\xfe\xff"):  # some editors on Windows save UTF-16
+        return data.decode("utf-16", "replace")
+    return data.decode("utf-8-sig", "replace")
+
+
+def _commit_facts(github: GitHub, repo: str, sha: str, date: str) -> dict:
+    """How many lines of source a commit changed, and which files it touched."""
+    changed, touched = 0, []
     for page in github.pages(f"/repos/{repo}/commits/{sha}"):
         for file in page.get("files", []):
+            touched.append(_short(file["filename"]))
             if language_of(file["filename"]):
-                added += file["additions"]
                 changed += file["additions"] + file["deletions"]
-    return {"sha": sha, "date": date, "added": added, "changed": changed}
+    return {"sha": sha, "date": date, "changed": changed, "touched": touched}
+
+
+ACRONYMS = {"ai": "AI", "api": "API", "dip": "DIP", "dsa": "DSA", "gpa": "GPA", "ui": "UI", "xml": "XML"}
 
 
 def readable(repo_name: str) -> str:
+    """"library_java_project" reads as "Library Java Project"."""
     words = [w for w in repo_name.replace("_", "-").split("-") if w]
-    if len(words) > 1 and words[-1].lower() == "app":
-        words.pop()
-    small = {"a", "an", "and", "of", "the"}
-    return " ".join(
-        w.lower() if i and w.lower() in small else w.title() if w.islower() or w.isupper() else w
-        for i, w in enumerate(words))
+    out = []
+    for i, word in enumerate(words):
+        lower = word.lower()
+        if lower in ACRONYMS:
+            out.append(ACRONYMS[lower])
+        elif i and lower in {"a", "an", "and", "of", "the"}:
+            out.append(lower)
+        elif word.islower() or word.isupper():
+            out.append(word.capitalize())
+        else:
+            out.append(word[0].upper() + word[1:])
+    return " ".join(out)

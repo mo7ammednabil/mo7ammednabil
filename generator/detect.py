@@ -1,4 +1,4 @@
-"""Works out languages and libraries from the files inside a repository."""
+"""Works out languages, libraries and a description from a repository's files."""
 from __future__ import annotations
 
 import html
@@ -10,7 +10,7 @@ LANGUAGES = {
     ".kt": "Kotlin", ".kts": "Kotlin", ".java": "Java", ".js": "JavaScript", ".jsx": "JavaScript",
     ".mjs": "JavaScript", ".ts": "TypeScript", ".tsx": "TypeScript", ".css": "CSS", ".scss": "SCSS",
     ".html": "HTML", ".cpp": "C++", ".cc": "C++", ".cxx": "C++", ".hpp": "C++", ".h": "C++", ".c": "C",
-    ".py": "Python", ".dart": "Dart", ".swift": "Swift", ".go": "Go", ".rs": "Rust", ".php": "PHP",
+    ".py": "Python", ".ipynb": "Python", ".dart": "Dart", ".swift": "Swift", ".go": "Go", ".rs": "Rust", ".php": "PHP",
 }
 SKIPPED_DIRS = {"node_modules", "build", "dist", "out", "vendor", "generated", ".gradle", ".idea", ".next"}
 
@@ -133,3 +133,36 @@ def app_name(texts: dict[str, str]) -> str | None:
                 if name and name.lower() not in {"my application", "app"} and not name.startswith("@"):
                     return name.title() if name.isupper() else name
     return None
+
+
+def notebook_code_size(text: str) -> int:
+    """Bytes of code in a notebook. Saved output (plots, tables) is not code."""
+    try:
+        cells = json.loads(text)["cells"]
+        return sum(len("".join(c.get("source", "")).encode()) for c in cells if c.get("cell_type") == "code")
+    except (json.JSONDecodeError, KeyError, TypeError, AttributeError):
+        return 0
+
+
+# Sentences that project templates put in a README; they say nothing about the project.
+_TEMPLATE = re.compile(r"template provides|bootstrapped with|new React Native|Kotlin Multiplatform|"
+                       r"getting started|npm (run|install|start)|welcome to|TODO", re.I)
+
+
+def readme_summary(text: str, limit: int = 150) -> str:
+    """The first sentence of real prose in a README, if there is one."""
+    text = re.sub(r"(?s)<!--.*?-->|```.*?```", "", text)
+    for block in re.split(r"\n\s*\n", text):
+        line = " ".join(block.split())
+        if not line or line.startswith(("#", "!", "<", "|", "- ", "* ", "+ ", ">", "[!", "`", "=", "---")):
+            continue
+        line = re.sub(r"!\[[^\]]*\]\([^)]*\)", "", line)
+        line = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", line)
+        line = re.sub(r"<[^>]+>|[*_`]", "", line).strip()
+        if len(line) < 25 or re.match(r"\d+[.)] ", line) or _TEMPLATE.search(line):
+            continue
+        sentence = re.split(r"(?<=[.!?])\s", line)[0]
+        if len(sentence) > limit:
+            sentence = sentence[:limit].rsplit(" ", 1)[0].rstrip(",;:") + "…"
+        return sentence
+    return ""

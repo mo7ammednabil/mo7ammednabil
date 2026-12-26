@@ -4,6 +4,17 @@ name = "Mohamed Nabil"
 name_ar = "محمد نبيل"
 tagline = "Android developer in Egypt. I build Kotlin and Jetpack Compose apps in Arabic and English."
 
+# Projects that get their own card, in this order. There are six places; any
+# left free go to the largest projects.
+featured = [
+  "mo7ammednabil/SAKANAK",
+  "mo7ammednabil/SAKANAK-APP",
+  "Yusef3bdulkarim/Final-Project-NewsApp-Kotlin-XML",
+  "mo7ammednabil/ClothesShop",
+  "mo7ammednabil/Plants-App",
+  "mo7ammednabil/portfolio",
+]
+
 # Team repositories to include, as "owner/name". GitHub search usually finds them
 # anyway; listing one here makes sure.
 include = ["Yusef3bdulkarim/Final-Project-NewsApp-Kotlin-XML"]

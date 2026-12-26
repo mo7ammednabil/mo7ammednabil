@@ -26,27 +26,33 @@ def percent(share: float) -> str:
 
 
 def language_shares(projects: list) -> list[tuple[str, float, list[str]]]:
-    """(language, share of all code, projects using it), biggest first."""
+    """(language, share of all code, projects using it), biggest first. A file
+    that sits in two repositories is counted once."""
     sizes: dict[str, int] = {}
     used: dict[str, list[str]] = {}
+    seen: set[str] = set()
     for project in projects:
-        for language, size in project["languages"].items():
-            sizes[language] = sizes.get(language, 0) + size
+        for language in project["languages"]:
             used.setdefault(language, []).append(project["name"])
+        for _, language, size, blob in project["files"]:
+            if blob not in seen:
+                seen.add(blob)
+                sizes[language] = sizes.get(language, 0) + size
     total = sum(sizes.values()) or 1
     return [(k, sizes[k] / total, used[k]) for k in sorted(sizes, key=lambda k: (-sizes[k], k))]
 
 
 def headline_figures(projects: list, pulls: list) -> list[tuple[str, str]]:
     commits = sum(len(p["commits"]) for p in projects)
-    lines = sum(c["added"] for p in projects for c in p["commits"])
     merged = sum(1 for p in pulls if p["merged"])
-    figures = [(f"{commits:,}", plural(commits, "commit")), (f"{lines:,}", "lines of code added")]
+    languages = len({language for p in projects for language in p["languages"]})
+    figures = [(f"{commits:,}", plural(commits, "commit"))]
     if merged:
         figures.append((f"{merged:,}", plural(merged, "pull request") + " merged"))
     elif pulls:
         figures.append((f"{len(pulls):,}", plural(len(pulls), "pull request") + " opened"))
     figures.append((f"{len(projects):,}", plural(len(projects), "project")))
+    figures.append((f"{languages:,}", plural(languages, "language")))
     return figures
 
 
@@ -89,7 +95,7 @@ def draw_activity(projects: list, pulls: list, theme: dict, layout: str, today: 
         top, base, label_size, axis_size = 362, 578, 23, 18
 
     canvas.add(f'<path d="M{left} {top - 30}H{width - left}" stroke="{theme["edge"]}"/>')
-    canvas.text(left, top + 8, "Commits per month", "medium", label_size, theme["muted"])
+    canvas.text(left, top + 8, "Commits per month over the last year", "medium", label_size, theme["muted"])
 
     months = monthly_commits(projects, today)
     peak = max((n for *_, n in months), default=0) or 1
@@ -175,7 +181,7 @@ def describe(project: dict) -> str:
             text = "Web app built with React."
         else:
             text = f"Written in {main_language(project)}."
-    if not project["own"]:
+    if project["shared"]:
         text = text.rstrip(".") + ". Team project."
     return text
 
@@ -220,7 +226,7 @@ def _commit_figure(canvas: Canvas, project: dict, theme: dict, x: float, y: floa
                    big: float, small: float, anchor: str) -> None:
     mine = len(project["commits"])
     value = str(mine)
-    label = f"of {project['total_commits']} commits" if not project["own"] else plural(mine, "commit")
+    label = f"of {project['total_commits']} commits" if project["shared"] else plural(mine, "commit")
     value_w, label_w = measure(value, "display", big), measure(label, "body", small)
     if anchor == "end":
         x -= value_w + 9 + label_w

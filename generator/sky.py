@@ -10,17 +10,16 @@ from typeset import Canvas, measure, wrap
 
 LAYOUTS = {
     "wide": {
-        "width": 1000, "height": 720, "title": (0, 0, 486, 278), "footer": 92, "anchor": (715, 290),
+        "width": 1000, "height": 720, "title": (0, 0, 486, 278), "margin": 46, "anchor": (715, 290), "constellations": 12, "size": 1.0,
         "name": 56, "arabic": 29, "tagline": 19, "label": 21, "label_width": 230, "sub": 14, "note": 15, "star": 1.0,
     },
     "tall": {
-        "width": 640, "height": 1180, "title": (0, 0, 640, 290), "footer": 196, "anchor": (380, 500),
+        "width": 640, "height": 1180, "title": (0, 0, 640, 290), "margin": 38, "anchor": (380, 500), "constellations": 8, "size": 0.72,
         "name": 62, "arabic": 33, "tagline": 25, "label": 29, "label_width": 300, "sub": 21, "note": 21, "star": 1.3,
     },
 }
 MAX_COMMIT_STARS = 120
 MAX_FILE_STARS = 220
-MAX_CONSTELLATIONS = 12
 
 
 def main_language(project: dict) -> str:
@@ -30,7 +29,7 @@ def main_language(project: dict) -> str:
 
 def commit_count(project: dict) -> str:
     mine = len(project["commits"])
-    if not project["own"]:
+    if project["shared"]:
         return f"{mine} of {project['total_commits']} commits"
     return f"{mine} commit" + ("" if mine == 1 else "s")
 
@@ -77,45 +76,73 @@ def _overlap(a, b) -> bool:
     return a[0] < b[2] and b[0] < a[2] and a[1] < b[3] and b[1] < a[3]
 
 
-def _weight(project: dict) -> int:
+def weight(project: dict) -> int:
     return len(project["files"]) + 6 * len(project["commits"])
 
 
-def charted(projects: list) -> list:
-    """Which projects fit in the sky: the three newest, then the largest."""
-    if len(projects) <= MAX_CONSTELLATIONS:
-        return projects
-    largest = sorted(projects[3:], key=lambda p: (-_weight(p), p["repo"]))
-    return projects[:3] + largest[:MAX_CONSTELLATIONS - 3]
+def charted(projects: list, featured: list, layout_name: str) -> list:
+    """Which projects fit in the sky: the featured ones, the three newest, then
+    the largest. A phone screen holds fewer."""
+    largest = sorted(projects, key=lambda p: (-weight(p), p["repo"]))
+    picked = {p["repo"]: p for p in featured + projects[:3] + largest}
+    names = list(picked)[:LAYOUTS[layout_name]["constellations"]]
+    return [p for p in projects if p["repo"] in names]
 
 
 def sky_name(project: dict, layout: dict) -> str:
     return wrap(project["name"], "italic", layout["label"], layout["label_width"], 1)[0]
 
 
-def arrange(projects: list, layout_name: str) -> tuple[dict, int]:
+def footer(projects: list, shown: int, layout_name: str) -> tuple[list, list, int]:
+    """The key under the chart: what the stars mean, which colour is which
+    language, and how tall that block has to be."""
+    layout = LAYOUTS[layout_name]
+    size, room = layout["note"], layout["width"] - 2 * layout["margin"]
+    note = ("Each bright star is one of my commits, bigger when it changed more lines. "
+            "Faint stars are source files, colored by language. The pulsing ring marks the newest commit.")
+    if shown < len(projects):
+        note += f" {shown} of {len(projects)} projects are charted; all are listed below."
+    lines = wrap(note, "body", size, room, 8)
+
+    sizes: dict[str, int] = {}
+    for p in projects:
+        for language, count in p["languages"].items():
+            sizes[language] = sizes.get(language, 0) + count
+    rows, x = [[]], 0.0
+    for language in sorted(sizes, key=lambda k: (-sizes[k], k)):
+        width = 16 + measure(language, "medium", size)
+        if rows[-1] and x + width > room:
+            rows.append([])
+            x = 0.0
+        rows[-1].append((language, x))
+        x += width + 24
+    height = size * (1.45 * (len(lines) - 1) + 1.5 * (len(rows) - 1) + 3) + 25
+    return lines, rows, round(height)
+
+
+def arrange(projects: list, layout_name: str, footer_height: int) -> tuple[dict, int]:
     """Find a place for each constellation and its name, and the height the
     chart needs. Bigger projects get more sky; the chart grows when it must."""
     layout = LAYOUTS[layout_name]
-    weight = {p["repo"]: _weight(p) for p in projects}
-    order = sorted(projects, key=lambda p: (-weight[p["repo"]], p["repo"]))
-    for extra in range(0, 1800, 150):
+    weights = {p["repo"]: weight(p) for p in projects}
+    order = sorted(projects, key=lambda p: (-weights[p["repo"]], p["repo"]))
+    for extra in range(0, 1800, 100):
         for scale in (1.0, 0.92, 0.84, 0.76):
-            placed = _try_arrange(order, weight, layout_name, layout, scale, layout["height"] + extra)
+            placed = _try_arrange(order, weights, layout_name, layout, scale, layout["height"] + extra, footer_height)
             if placed:
                 return placed, layout["height"] + extra
     raise RuntimeError("the constellations do not fit; exclude some projects in config.toml")
 
 
-def _try_arrange(order, weight, layout_name, layout, scale, height):
+def _try_arrange(order, weights, layout_name, layout, scale, height, footer_height):
     width, margin = layout["width"], 26
-    bottom = height - layout["footer"]
+    bottom = height - footer_height
     reserved = [layout["title"]]
     label_height = layout["label"] + layout["sub"] + 16
     rng = random.Random(f"sky-{layout_name}")
     placed, circles, labels = {}, [], []
     for index, project in enumerate(order):
-        radius = max(44.0, min(180.0, 30 + 9.6 * math.sqrt(weight[project["repo"]]))) * scale
+        radius = max(44.0, min(180.0, 30 + 9.6 * math.sqrt(weights[project["repo"]])) * layout["size"]) * scale
         half = max(measure(sky_name(project, layout), "italic", layout["label"]),
                    measure(commit_count(project), "body", layout["sub"])) / 2 + 14
         side = max(radius, half)
@@ -155,7 +182,7 @@ def constellation(project: dict, cx: float, cy: float, radius: float, star_scale
              for (x, y), c in zip(points, commits)]
 
     files, taken = [], []
-    for digest, language, size in project["files"][:MAX_FILE_STARS]:
+    for digest, language, size, _ in project["files"][:MAX_FILE_STARS]:
         rng = random.Random(digest)
         for _ in range(10):
             d, a = radius * rng.random() ** 0.6, rng.random() * math.tau
@@ -224,7 +251,7 @@ def draw_sky(projects: list, config: dict, theme: dict, layout_name: str, arrang
     _chart_grid(canvas, theme)
 
     # Name, set where the chart's title plate would be.
-    left = 46 if layout_name == "wide" else 38
+    left = layout["margin"]
     y = 62 + layout["name"] * 0.78
     canvas.text(left, y, config["name"], "display", layout["name"], theme["ink"])
     y += layout["arabic"] * 1.65
@@ -278,35 +305,23 @@ def draw_sky(projects: list, config: dict, theme: dict, layout_name: str, arrang
         canvas.text(cx, label_y + layout["sub"] + 6, commit_count(project), "body", layout["sub"],
                     theme["muted"], "middle")
 
-    _footer(canvas, every, len(projects), theme, layout_name, layout)
+    _footer(canvas, footer(every, len(projects), layout_name), theme, layout)
     return canvas.svg()
 
 
-def _footer(canvas: Canvas, projects: list, shown: int, theme: dict, layout_name: str, layout: dict) -> None:
-    """How to read the chart, and which colour is which language."""
-    left = 46 if layout_name == "wide" else 38
-    size = layout["note"]
-    y = canvas.height - layout["footer"] + size + 12
-    canvas.add(f'<path d="M{left} {y - size - 14}H{canvas.width - left}" stroke="{theme["edge"]}"/>')
-    note = ("Each bright star is one of my commits, bigger when it changed more lines. "
-            "Faint stars are source files, colored by language. The pulsing ring marks the newest commit.")
-    if shown < len(projects):
-        note += f" {shown} of {len(projects)} projects are charted; all are listed below."
-    for line in wrap(note, "body", size, canvas.width - 2 * left, 3):
+def _footer(canvas: Canvas, content: tuple, theme: dict, layout: dict) -> None:
+    lines, rows, height = content
+    left, size = layout["margin"], layout["note"]
+    top = canvas.height - height
+    canvas.add(f'<path d="M{left} {top - 2}H{canvas.width - left}" stroke="{theme["edge"]}"/>')
+    y = top + size + 12
+    for line in lines:
         canvas.text(left, y, line, "body", size, theme["muted"])
         y += size * 1.45
-
-    sizes: dict[str, int] = {}
-    for p in projects:
-        for language, count in p["languages"].items():
-            sizes[language] = sizes.get(language, 0) + count
-    x, y = left, y + size * 0.55
-    for language in sorted(sizes, key=lambda k: (-sizes[k], k)):
-        width = 18 + measure(language, "medium", size)
-        if x + width > canvas.width - left:
-            if y + size * 1.5 > canvas.height - 10:
-                break
-            x, y = left, y + size * 1.5
-        canvas.add(f'<circle cx="{x + 5}" cy="{y - size * 0.34:.1f}" r="5" fill="{color(language, theme)}"/>')
-        canvas.text(x + 16, y, language, "medium", size, theme["ink"])
-        x += width + 24
+    y += size * 0.55
+    for row in rows:
+        for language, x in row:
+            canvas.add(f'<circle cx="{left + x + 5:.1f}" cy="{y - size * 0.34:.1f}" r="5" '
+                       f'fill="{color(language, theme)}"/>')
+            canvas.text(left + x + 16, y, language, "medium", size, theme["ink"])
+        y += size * 1.5

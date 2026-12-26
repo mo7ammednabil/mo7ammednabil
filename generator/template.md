@@ -17,17 +17,17 @@
 
 {{projects}}
 
+<details>
+<summary>All {{count}} projects</summary>
+
+{{table}}
+
+</details>
+
 ## Experience
 
 **Android Developer Intern**, Digital Egypt Pioneers Initiative (DEPI), November 2025 to July 2026. Kotlin and Jetpack Compose with MVVM, Firebase Authentication and Firestore, Retrofit, Room, and Git teamwork.
 
 Computer Science student at Damanhour University.
-
-<details>
-<summary>The same information as a table</summary>
-
-{{table}}
-
-</details>
 
 <sub>This page is rebuilt every day from my repositories by <a href="generator">this script</a>.</sub>

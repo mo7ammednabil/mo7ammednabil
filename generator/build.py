@@ -17,12 +17,13 @@ from pathlib import Path
 from collect import GitHub, collect
 from panels import (draw_activity, draw_languages, draw_project, headline_figures, language_shares,
                     percent, short_date)
-from sky import arrange, charted, draw_sky
+from sky import arrange, charted, draw_sky, footer, weight
 from theme import THEMES
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 LAYOUT_NAMES = ("wide", "tall")
+CARDS = 6
 
 
 def slug(project: dict) -> str:
@@ -30,18 +31,34 @@ def slug(project: dict) -> str:
     return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
 
 
+def featured(projects: list, config: dict) -> list:
+    """The projects that get a card: those named in config.toml, then the largest."""
+    by_name = {p["repo"].lower(): p for p in projects}
+    chosen = [by_name[n.lower()] for n in config.get("featured", []) if n.lower() in by_name]
+    rest = sorted((p for p in projects if p not in chosen), key=lambda p: (-weight(p), p["repo"]))
+    return (chosen + rest)[:CARDS]
+
+
+def ordered(projects: list, config: dict) -> list:
+    """Featured projects first, so their names lead wherever projects are listed."""
+    cards = featured(projects, config)
+    return cards + [p for p in projects if p not in cards]
+
+
 def artwork(snapshot: dict, config: dict, today: date) -> dict[str, str]:
     """Every SVG on the page, by file name."""
     projects, pulls = snapshot["projects"], snapshot["pulls"]
+    cards = featured(projects, config)
     files = {}
     for layout in LAYOUT_NAMES:
-        arranged = arrange(charted(projects), layout)
+        chart = charted(projects, cards, layout)
+        arranged = arrange(chart, layout, footer(projects, len(chart), layout)[2])
         for mode, theme in THEMES.items():
             end = f"{layout}-{mode}.svg"
             files[f"sky-{end}"] = draw_sky(projects, config, theme, layout, arranged)
             files[f"activity-{end}"] = draw_activity(projects, pulls, theme, layout, today)
-            files[f"languages-{end}"] = draw_languages(projects, theme, layout)
-            for project in projects:
+            files[f"languages-{end}"] = draw_languages(ordered(projects, config), theme, layout)
+            for project in cards:
                 files[f"project-{slug(project)}-{end}"] = draw_project(project, pulls, theme, layout)
     return files
 
@@ -59,15 +76,19 @@ def picture(stem: str, alt: str) -> str:
 def page(snapshot: dict, config: dict) -> str:
     projects, pulls = snapshot["projects"], snapshot["pulls"]
     figures = ", ".join(f"{value} {label}" for value, label in headline_figures(projects, pulls))
-    languages = ", ".join(f"{name} {percent(share)}" for name, share, _ in language_shares(projects))
+    languages = ", ".join(f"{name} {percent(share)}"
+                          for name, share, _ in language_shares(ordered(projects, config)))
 
     cards = "\n\n".join(
         f'<a href="{p["url"]}">\n{picture("project-" + slug(p), p["name"] + " on GitHub")}\n</a>'
-        for p in projects)
+        for p in featured(projects, config))
 
     rows = ["| Project | My commits | Languages | Built with | Last commit |", "|---|--:|---|---|---|"]
     for p in projects:
-        rows.append(f'| [{p["name"]}]({p["url"]}) | {len(p["commits"])} | {", ".join(p["languages"])} | '
+        mine = len(p["commits"])
+        commits = f'{mine} of {p["total_commits"]}' if p["shared"] else str(mine)
+        used = sorted(p["languages"], key=lambda k: (-p["languages"][k], k))
+        rows.append(f'| [{p["name"]}]({p["url"]}) | {commits} | {", ".join(used)} | '
                     f'{", ".join(p["tech"])} | {short_date(p["commits"][-1]["date"])} |')
 
     parts = {
@@ -76,11 +97,21 @@ def page(snapshot: dict, config: dict) -> str:
         "activity": picture("activity", figures),
         "languages": picture("languages", "Languages across my projects: " + languages),
         "projects": cards,
+        "count": str(len(projects)),
         "table": "\n".join(rows) + f"\n\n{figures}.\n\nLanguages: {languages}.",
         **config["links"],
     }
     template = (HERE / "template.md").read_text(encoding="utf-8")
     return re.sub(r"\{\{(\w+)\}\}", lambda m: parts[m.group(1)], template)
+
+
+def dump(snapshot: dict) -> str:
+    """JSON with one project per line, to keep the file small and its diffs readable."""
+    def compact(value):
+        return json.dumps(value, ensure_ascii=False, separators=(",", ":"))
+
+    rows = ",\n".join(compact(p) for p in snapshot["projects"])
+    return f'{{"projects":[\n{rows}\n],\n"pulls":{compact(snapshot["pulls"])}}}\n'
 
 
 def main() -> None:
@@ -110,7 +141,7 @@ def main() -> None:
     (ROOT / "README.md").write_text(page(snapshot, config), encoding="utf-8")
     if not args.snapshot:
         saved.parent.mkdir(exist_ok=True)
-        saved.write_text(json.dumps(snapshot, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        saved.write_text(dump(snapshot), encoding="utf-8")
 
     commits = sum(len(p["commits"]) for p in snapshot["projects"])
     print(f"::notice title=Profile page::{len(snapshot['projects'])} projects, {commits} commits, "
