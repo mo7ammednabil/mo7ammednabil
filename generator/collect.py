@@ -6,6 +6,7 @@ requests, languages and libraries all come from here.
 from __future__ import annotations
 
 import base64
+from datetime import date, datetime, time, timezone
 import hashlib
 import json
 import sys
@@ -42,6 +43,26 @@ class GitHub:
                     raise
                 time.sleep(wait)
 
+    def graphql(self, query: str, variables: dict):
+        """Run a GitHub GraphQL query using the workflow token."""
+        headers = {
+            "Accept": "application/vnd.github+json",
+            "Content-Type": "application/json",
+            "User-Agent": "profile-readme",
+            "X-GitHub-Api-Version": "2022-11-28",
+        }
+        if self.token:
+            headers["Authorization"] = f"Bearer {self.token}"
+        payload = json.dumps({"query": query, "variables": variables}).encode()
+        request = urllib.request.Request(API + "/graphql", data=payload, headers=headers, method="POST")
+        with urllib.request.urlopen(request, timeout=30) as reply:
+            result = json.load(reply)
+        if result.get("errors"):
+            raise RuntimeError("GitHub contribution calendar query failed: " +
+                               "; ".join(error.get("message", "Unknown GraphQL error")
+                                         for error in result["errors"]))
+        return result["data"]
+
     def get(self, path: str, **params):
         query = f"?{urllib.parse.urlencode(params)}" if params else ""
         return self.request(API + path + query)[0]
@@ -77,6 +98,7 @@ def collect(github: GitHub, config: dict, previous: dict | None) -> dict:
     known = {c["sha"]: c for p in before for c in p["commits"] if "touched" in c}
     notebooks = {f[3]: f[2] for p in before for f in p["files"] if len(f) == 4}
 
+    contribution_days = _contribution_days(github, user)
     pulls = [i for page in github.pages("/search/issues", q=f"author:{user} is:pr") for i in page["items"]]
     searched = [i for page in github.pages("/search/commits", q=f"author:{user}") for i in page["items"]]
 
@@ -105,12 +127,57 @@ def collect(github: GitHub, config: dict, previous: dict | None) -> dict:
     projects.sort(key=lambda p: (p["commits"][-1]["date"], p["repo"]), reverse=True)
     return {
         "projects": projects,
+        "contribution_days": contribution_days,
         "pulls": sorted(
             ({"repo": i["repository_url"].split("/repos/", 1)[1], "number": i["number"],
               "merged": bool(i.get("pull_request", {}).get("merged_at")), "open": i["state"] == "open"}
              for i in pulls),
             key=lambda p: (p["repo"].lower(), p["number"])),
     }
+
+
+def _contribution_days(github: GitHub, user: str) -> list[str]:
+    """Get GitHub's own contribution calendar, including PRs, reviews and private activity."""
+    query = """
+    query($login: String!, $from: DateTime!, $to: DateTime!) {
+      user(login: $login) {
+        contributionsCollection(from: $from, to: $to) {
+          contributionCalendar {
+            weeks {
+              contributionDays {
+                date
+                contributionCount
+              }
+            }
+          }
+        }
+      }
+    }
+    """
+    created = date.fromisoformat(github.get(f"/users/{user}")["created_at"][:10])
+    today = date.today()
+    active = set()
+    for year in range(created.year, today.year + 1):
+        start = max(created, date(year, 1, 1))
+        end = min(today, date(year, 12, 31))
+        if start > end:
+            continue
+        from_dt = datetime.combine(start, time.min, tzinfo=timezone.utc)
+        to_dt = datetime.combine(end, time.max, tzinfo=timezone.utc)
+        data = github.graphql(query, {
+            "login": user,
+            "from": from_dt.isoformat().replace("+00:00", "Z"),
+            "to": to_dt.isoformat().replace("+00:00", "Z"),
+        })
+        account = data.get("user")
+        if account is None:
+            raise RuntimeError(f"GitHub user {user!r} was not found in the contribution calendar.")
+        weeks = account["contributionsCollection"]["contributionCalendar"]["weeks"]
+        for week in weeks:
+            for day in week["contributionDays"]:
+                if day["contributionCount"] > 0:
+                    active.add(day["date"])
+    return sorted(active)
 
 
 def _short(text: str) -> str:
