@@ -167,8 +167,8 @@ def _contribution_days(github: GitHub, user: str) -> list[str]:
             end_day = min(today + timedelta(days=1), window_end)
             if start_day >= end_day:
                 continue
-            from_dt = datetime.combine(start_day, time.min, tzinfo=timezone.utc)
-            to_dt = datetime.combine(end_day, time.min, tzinfo=timezone.utc)
+            from_dt = datetime.combine(start_day, dt_time.min, tzinfo=timezone.utc)
+            to_dt = datetime.combine(end_day, dt_time.min, tzinfo=timezone.utc)
             data = github.graphql(query, {
                 "login": user,
                 "from": from_dt.isoformat().replace("+00:00", "Z"),
