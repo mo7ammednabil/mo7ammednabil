@@ -6,7 +6,7 @@ requests, languages and libraries all come from here.
 from __future__ import annotations
 
 import base64
-from datetime import date, datetime, time, timedelta, timezone
+from datetime import date, datetime, time as dt_time, timedelta, timezone
 import hashlib
 import json
 import sys
