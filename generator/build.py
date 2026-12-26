@@ -58,7 +58,8 @@ def artwork(snapshot: dict, config: dict, today: date) -> dict[str, str]:
             end = f"{layout}-{mode}.svg"
             files[f"sky-{end}"] = draw_sky(projects, config, theme, layout, arranged)
             files[f"activity-{end}"] = draw_activity(
-                projects, pulls, theme, layout, today, config.get("timezone", "Africa/Cairo"))
+                projects, pulls, theme, layout, today, config.get("timezone", "Africa/Cairo"),
+                snapshot.get("contribution_days", []))
             files[f"languages-{end}"] = draw_languages(ordered(projects, config), theme, layout)
             files[f"experience-{end}"] = draw_experience(theme, layout)
             for project in cards:
@@ -80,7 +81,7 @@ def page(snapshot: dict, config: dict, today: date) -> str:
     projects, pulls = snapshot["projects"], snapshot["pulls"]
     timezone_name = config.get("timezone", "Africa/Cairo")
     figures = ", ".join(
-        f"{value} {label}" for value, label in headline_figures(projects, pulls, today, timezone_name))
+        f"{value} {label}" for value, label in headline_figures(projects, pulls, today, timezone_name, snapshot.get("contribution_days", [])))
     languages = ", ".join(f"{name} {percent(share)}"
                           for name, share, _ in language_shares(ordered(projects, config)))
 
@@ -117,7 +118,7 @@ def dump(snapshot: dict) -> str:
         return json.dumps(value, ensure_ascii=False, separators=(",", ":"))
 
     rows = ",\n".join(compact(p) for p in snapshot["projects"])
-    return f'{{"projects":[\n{rows}\n],\n"pulls":{compact(snapshot["pulls"])}}}\n'
+    return f'{{"projects":[\n{rows}\n],\n"contribution_days":{compact(snapshot.get("contribution_days", []))},"pulls":{compact(snapshot["pulls"])}}}\n'
 
 
 def main() -> None:
