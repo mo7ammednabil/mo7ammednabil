@@ -6,7 +6,7 @@ requests, languages and libraries all come from here.
 from __future__ import annotations
 
 import base64
-from datetime import date, datetime, time, timezone
+from datetime import date, datetime, time, timedelta, timezone
 import hashlib
 import json
 import sys
@@ -137,7 +137,7 @@ def collect(github: GitHub, config: dict, previous: dict | None) -> dict:
 
 
 def _contribution_days(github: GitHub, user: str) -> list[str]:
-    """Get GitHub's own contribution calendar, including PRs, reviews and private activity."""
+    """Get GitHub's own contribution calendar, including issues, PRs, reviews and commits."""
     query = """
     query($login: String!, $from: DateTime!, $to: DateTime!) {
       user(login: $login) {
@@ -158,27 +158,31 @@ def _contribution_days(github: GitHub, user: str) -> list[str]:
     today = date.today()
     active = set()
     for year in range(created.year, today.year + 1):
-        start = max(created, date(year, 1, 1))
-        end = min(today, date(year, 12, 31))
-        if start > end:
-            continue
-        from_dt = datetime.combine(start, time.min, tzinfo=timezone.utc)
-        to_dt = datetime.combine(end, time.max, tzinfo=timezone.utc)
-        data = github.graphql(query, {
-            "login": user,
-            "from": from_dt.isoformat().replace("+00:00", "Z"),
-            "to": to_dt.isoformat().replace("+00:00", "Z"),
-        })
-        account = data.get("user")
-        if account is None:
-            raise RuntimeError(f"GitHub user {user!r} was not found in the contribution calendar.")
-        weeks = account["contributionsCollection"]["contributionCalendar"]["weeks"]
-        for week in weeks:
-            for day in week["contributionDays"]:
-                if day["contributionCount"] > 0:
-                    active.add(day["date"])
+        # GitHub limits each contributionsCollection query to a one-year window.
+        for window_start, window_end in (
+            (date(year, 1, 1), date(year, 7, 1)),
+            (date(year, 7, 1), date(year + 1, 1, 1)),
+        ):
+            start_day = max(created, window_start)
+            end_day = min(today + timedelta(days=1), window_end)
+            if start_day >= end_day:
+                continue
+            from_dt = datetime.combine(start_day, time.min, tzinfo=timezone.utc)
+            to_dt = datetime.combine(end_day, time.min, tzinfo=timezone.utc)
+            data = github.graphql(query, {
+                "login": user,
+                "from": from_dt.isoformat().replace("+00:00", "Z"),
+                "to": to_dt.isoformat().replace("+00:00", "Z"),
+            })
+            account = data.get("user")
+            if account is None:
+                raise RuntimeError(f"GitHub user {user!r} was not found in the contribution calendar.")
+            weeks = account["contributionsCollection"]["contributionCalendar"]["weeks"]
+            for week in weeks:
+                for day in week["contributionDays"]:
+                    if day["contributionCount"] > 0 and start_day.isoformat() <= day["date"] < end_day.isoformat():
+                        active.add(day["date"])
     return sorted(active)
-
 
 def _short(text: str) -> str:
     return hashlib.sha1(text.encode()).hexdigest()[:10]
