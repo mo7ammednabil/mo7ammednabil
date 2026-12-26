@@ -144,7 +144,6 @@ def draw_languages(projects: list, theme: dict, layout: str) -> str:
     subtitle = "Share of the code across all my projects"
     canvas.text(left, 86 if wide else 108, subtitle, "body", 16 if wide else 22, theme["muted"])
 
-    largest = shares[0][1] if shares else 1
     for i, (name, share, names) in enumerate(shares):
         y = header + i * row
         tint = color(name, theme)
@@ -160,7 +159,7 @@ def draw_languages(projects: list, theme: dict, layout: str) -> str:
             canvas.text(width - left, y, percent(share), "bold", 25, theme["ink"], "end")
             track_x, track_w, track_y = left, width - 2 * left, y + 14
             canvas.text(left, y + 56, _used_in(names, 20, width - 2 * left), "body", 20, theme["muted"])
-        filled = max(8.0, track_w * share / largest)
+        filled = max(8.0, track_w * share)  # the full track is 100%
         canvas.add(f'<rect x="{track_x}" y="{track_y}" width="{track_w}" height="8" rx="4" '
                    f'fill="{theme["track"]}"/>'
                    f'<rect x="{track_x}" y="{track_y}" width="{filled:.1f}" height="8" rx="4" fill="{tint}"/>')
